@@ -1,0 +1,37 @@
+{{- /* Chicago (17th) notes style. r = reference map, loc = locator, short = use short form */ -}}
+{{- $r := .r -}}{{- $loc := .loc -}}
+{{- $out := "" -}}
+{{- if .short -}}
+  {{- if eq $r.type "article" "chapter" "web" -}}{{- $out = printf "%s, “%s”" ($r.short_author | default $r.author) ($r.short_title | default $r.title) -}}{{- else -}}{{- $out = printf "%s, <em>%s</em>" ($r.short_author | default $r.author) ($r.short_title | default $r.title) -}}{{- end -}}
+  {{- with $loc }}{{ $out = printf "%s, %s" $out . }}{{ end -}}
+{{- else -}}
+  {{- $a := $r.author -}}
+  {{- if eq $r.type "book" -}}
+    {{- $out = printf "%s<em>%s</em>" (cond (ne $a "") (printf "%s, " $a) "") $r.title -}}
+    {{- with $r.translator }}{{ $out = printf "%s, trans. %s" $out . }}{{ end -}}
+    {{- with $r.edition }}{{ $out = printf "%s, %s" $out . }}{{ end -}}
+    {{- $out = printf "%s (%s%s%s)" $out (cond (ne ($r.place | default "") "") (printf "%s: " $r.place) "") ($r.publisher | default "") (cond (ne (string ($r.year | default "")) "") (printf ", %v" $r.year) "") -}}
+  {{- else if eq $r.type "chapter" -}}
+    {{- $out = printf "%s, “%s,” in <em>%s</em>" $a $r.title $r.container -}}
+    {{- with $r.editor }}{{ $out = printf "%s, ed. %s" $out . }}{{ end -}}
+    {{- $out = printf "%s (%s%s, %v)" $out (cond (ne ($r.place | default "") "") (printf "%s: " $r.place) "") $r.publisher $r.year -}}
+  {{- else if eq $r.type "article" -}}
+    {{- $out = printf "%s, “%s,” <em>%s</em>" $a $r.title $r.container -}}
+    {{- with $r.volume }}{{ $out = printf "%s %v" $out . }}{{ end -}}
+    {{- with $r.issue }}{{ $out = printf "%s, no. %v" $out . }}{{ end -}}
+    {{- $out = printf "%s (%v)" $out $r.year -}}
+    {{- if $loc }}{{ $out = printf "%s: %s" $out $loc }}{{ $loc = "" }}{{ else if $r.pages }}{{ $out = printf "%s: %s" $out $r.pages }}{{ end -}}
+  {{- else if eq $r.type "case" -}}
+    {{- $out = printf "<em>%s</em>, %s%s (%v)" $r.title $r.container (cond (ne $loc "") (printf ", %s" $loc) "") $r.year -}}{{- $loc = "" -}}
+  {{- else if eq $r.type "classical" -}}
+    {{- $out = printf "%s, <em>%s</em>" $a $r.title -}}
+  {{- else -}}{{- /* web / report */ -}}
+    {{- $out = printf "%s%s“%s,”" $a (cond (ne $a "") ", " "") $r.title -}}
+    {{- with $r.container }}{{ $out = printf "%s %s," $out . }}{{ end -}}
+    {{- if not $r.container }}{{ with $r.date }}{{ $out = printf "%s %s" $out . }}{{ else }}{{ $out = printf "%s %v" $out $r.year }}{{ end }}{{ end -}}
+  {{- end -}}
+  {{- with $loc }}{{ $out = printf "%s, %s" $out . }}{{ end -}}
+  {{- $out = strings.TrimSuffix "," $out -}}
+  {{- with $r.doi }}{{ $out = printf "%s, <a href=\"https://doi.org/%s\">https://doi.org/%s</a>" $out . . }}{{ else }}{{ with $r.url }}{{ $out = printf "%s, <a href=\"%s\">%s</a>" $out . . }}{{ end }}{{ end -}}
+{{- end -}}
+{{- return $out -}}

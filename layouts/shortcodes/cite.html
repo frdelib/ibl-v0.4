@@ -1,0 +1,16 @@
+{{- /* Numbered footnote marker.
+  Usage: {{< cite key="moore2016" loc="1" >}}  |  {{< cite key="a;b" pre=";but see" >}} (text before each source)
+          |  {{< cite key="a;b" loc="12;3" >}}
+         {{< cite note="Author's comment only." >}}  |  {{< cite key="x" loc="p. 5" note="Extra comment." >}}
+  Notes are numbered per page in reading order and listed by {{< notes >}}. */ -}}
+{{- $p := .Page -}}
+{{- $p.Store.Add "fnCount" 1 -}}
+{{- $n := $p.Store.Get "fnCount" -}}
+{{- $keys := slice -}}{{- with .Get "key" -}}{{- range split . ";" -}}{{- $keys = $keys | append (trim . " ") -}}{{- end -}}{{- end -}}
+{{- range $keys -}}{{- if not (index site.Data.references .) -}}{{- errorf "cite: unknown reference key %q in %s" . $p.File.Path -}}{{- end -}}{{- end -}}
+{{- $locs := slice -}}{{- with .Get "loc" -}}{{- range split . ";" -}}{{- $locs = $locs | append (trim . " ") -}}{{- end -}}{{- end -}}
+{{- $pres := slice -}}{{- with .Get "pre" -}}{{- range split . ";" -}}{{- $pres = $pres | append (trim . " ") -}}{{- end -}}{{- end -}}
+{{- $entry := dict "n" $n "keys" $keys "locs" $locs "pres" $pres "note" (.Get "note" | default "") -}}
+{{- $p.Store.SetInMap "fnotes" (printf "%04d" $n) $entry -}}
+<sup class="fn-ref" id="fnref-{{ $n }}"><a href="#fn-{{ $n }}" aria-label="Note {{ $n }}">{{ $n }}</a></sup>
+{{- /**/ -}}

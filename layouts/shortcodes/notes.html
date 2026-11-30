@@ -1,0 +1,38 @@
+{{- $p := .Page -}}
+{{- with $p.Store.Get "fnotes" -}}
+<section class="endnotes" aria-label="Notes">
+<h3 class="endnotes-title">Notes</h3>
+<ol class="endnotes-list">
+{{- $seen := dict -}}
+{{- range $k, $e := . -}}
+  <li id="fn-{{ $e.n }}" value="{{ $e.n }}">
+  {{- $parts := slice -}}
+  {{- range $i, $key := $e.keys -}}
+    {{- $ref := index site.Data.references $key -}}
+    {{- $loc := "" -}}{{- if lt $i (len $e.locs) -}}{{- $loc = index $e.locs $i -}}{{- end -}}
+    {{- $short := isset $seen $key -}}
+    {{- $pre := "" -}}{{- if lt $i (len $e.pres) -}}{{- $pre = index $e.pres $i -}}{{- end -}}
+    {{- $txt := partial "refs/note.html" (dict "r" $ref "loc" $loc "short" $short) -}}
+    {{- if $pre -}}{{- $txt = printf "%s %s" $pre $txt -}}{{- end -}}
+    {{- /* link to the highlighted / free copy of the source (data/sourcelinks.yaml, data/hlpages.yaml) */ -}}
+    {{- with index site.Data.sourcelinks $key -}}
+      {{- $pg := index site.Data.hlpages (printf "%s|%d|%s" $p.File.Path $e.n $key) -}}
+      {{- if eq .kind "hosted" -}}
+        {{- $u := absURL .href -}}{{- if $pg -}}{{- $u = printf "%s#page=%v" $u $pg -}}{{- end -}}
+        {{- $txt = printf "%s <span class=\"src-link\">[<a href=\"%s\" target=\"_blank\" rel=\"noopener\">highlighted article%s</a>]</span>" $txt $u (cond (ne $pg nil) (printf ", PDF p. %v" $pg) "") -}}
+      {{- else if eq .kind "clean" -}}
+        {{- $txt = printf "%s <span class=\"src-link\">[<a href=\"%s\" target=\"_blank\" rel=\"noopener\">article PDF</a>]</span>" $txt (absURL .href) -}}
+      {{- else if eq .kind "free" -}}
+        {{- $txt = printf "%s <span class=\"src-link\">[<a href=\"%s\" target=\"_blank\" rel=\"noopener\">free full text</a>]</span>" $txt .href -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $parts = $parts | append $txt -}}
+    {{- $seen = merge $seen (dict $key true) -}}
+  {{- end -}}
+  {{- $joined := delimit $parts "; " -}}{{- with $joined -}}{{- $f := substr . 0 1 -}}{{- if eq $f (lower $f) -}}{{- $joined = printf "%s%s" (upper $f) (substr . 1) -}}{{- end -}}{{- end -}}{{- if $parts -}}{{- if strings.HasSuffix $joined "”" -}}{{- $joined = printf "%s.”" (strings.TrimSuffix "”" $joined) -}}{{- else -}}{{- $joined = printf "%s." $joined -}}{{- end -}}{{- end -}}{{- $joined | safeHTML -}}
+  {{- with $e.note }} {{ . | markdownify }}{{ end }}
+  <a class="fn-back" href="#fnref-{{ $e.n }}" aria-label="Back to text">↩</a></li>
+{{- end -}}
+</ol>
+</section>
+{{- end -}}

@@ -1,0 +1,79 @@
+{{ define "main" }}
+
+<style>
+  /* Hide the top-right header menu only on the homepage */
+  header .nav,
+  header nav {
+    display: none !important;
+  }
+</style>
+
+<div class="home-wrapper">
+
+  <div class="home-image">
+    <img src='{{ "images/cover.png" | relURL }}' alt="Cover image">
+  </div>
+
+  <div class="home-right">
+    <h1 class="home-title">In the Beginning Is Life</h1>
+
+    <p class="home-subtitle">
+      Science, Philosophy, and the Moral Ground of Human Embryo
+    </p>
+
+    <p class="home-author">Frdelib</p>
+
+    <p class="home-edition">
+      Referenced edition (v0.4) — every scientific claim in Chapters 1–4 is footnoted,
+      and each note links to the cited article: open-access articles open as a copy with
+      the cited passages highlighted; others link to the free full text or the publisher.
+    </p>
+
+    <nav class="home-nav" aria-label="Book navigation">
+      <ul>
+        <li>
+          <a href='{{ "dedication/" | relURL }}'>Dedication</a>
+        </li>
+
+        <li>
+          <a href='{{ "book/chapter1/" | relURL }}'>
+            Chapter 1 — Introduction
+          </a>
+        </li>
+
+        <li>
+          <a href='{{ "book/chapter2/" | relURL }}'>
+            Chapter 2 — Biology of Human Beginning
+          </a>
+        </li>
+
+        <li>
+          <a href='{{ "book/chapter3/" | relURL }}'>
+            Chapter 3 — Philosophy of Human Worth
+          </a>
+        </li>
+
+        <li>
+          <a href='{{ "book/chapter4/" | relURL }}'>
+            Chapter 4 — Law and the Problem of Beginnings
+          </a>
+        </li>
+
+        <li>
+          <a href='{{ "book/chapter5/" | relURL }}'>
+            Chapter 5 — At the Edge of Principle
+          </a>
+        </li>
+
+        <li>
+          <a href='{{ "files/in-the-beginning-is-life-v0.4.pdf" | relURL }}'>
+            Download PDF
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+</div>
+
+{{ end }}

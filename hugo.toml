@@ -1,0 +1,40 @@
+relativeURLs = false
+canonifyURLs= true
+
+baseURL = "https://frdelib.org/ibl-v0.4/"
+languageCode = "en-us"
+title = ""
+theme = "papermod"
+
+paginate = 0
+enableRobotsTXT = true
+buildDrafts = true
+
+[params]
+  defaultTheme = "light"
+  disableThemeToggle = true
+  showReadingTime = false
+  showShareButtons = false
+  showPostNavLinks = false
+  showBreadCrumbs = false
+  showCodeCopyButtons = true
+  showRssButtonInSectionTermList = false
+  showToc = false          # we manage TOC manually on the home page
+  mainSections = ["none"]
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+[menu]
+
+  [[menu.main]]
+    identifier = "home"
+    name = "Home"
+    url = ""
+    weight = 1
+[params.version]
+  label = "Version v0.4.0 — referenced edition"
+  date = "2026-11-30"
+
+  

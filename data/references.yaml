@@ -1,0 +1,2710 @@
+moore2016:
+  type: book
+  author: Keith L. Moore, T. V. N. Persaud, and Mark G. Torchia
+  short_author: Moore, Persaud, and Torchia
+  title: 'The Developing Human: Clinically Oriented Embryology'
+  short_title: Developing Human
+  edition: 10th ed.
+  place: Philadelphia
+  publisher: Elsevier
+  year: 2016
+  origin: collection
+  source_file: pro_life/Early Human Embryonic Development from First Cleavage to Implantation.pdf (reference list)
+orahilly2001:
+  type: book
+  author: Ronan O’Rahilly and Fabiola Müller
+  short_author: O’Rahilly and Müller
+  title: Human Embryology and Teratology
+  short_title: Human Embryology
+  edition: 3rd ed.
+  place: New York
+  publisher: Wiley-Liss
+  year: 2001
+  origin: collection
+  source_file: pro_life STANDARD draft, Technical Appendix ‘Sources’ no. 3
+george2009:
+  type: article
+  author: Robert P. George and Patrick Lee
+  short_author: George and Lee
+  title: 'Embryonic Human Persons: Talking Point on Morality and Human Embryo Research'
+  short_title: Embryonic Human Persons
+  container: EMBO Reports
+  volume: 10
+  issue: 4
+  year: 2009
+  pages: 301–6
+  doi: 10.1038/embor.2009.42
+  origin: collection
+  source_file: icloud/Embryonic_human_persons_Talking_Point_on.pdf
+georgetollefsen2008:
+  type: book
+  author: Robert P. George and Christopher Tollefsen
+  short_author: George and Tollefsen
+  title: 'Embryo: A Defense of Human Life'
+  short_title: Embryo
+  place: New York
+  publisher: Doubleday
+  year: 2008
+  origin: collection
+  source_file: pro_life/substance_ontology_counter_arguments.pdf (reference list)
+braude1988:
+  type: article
+  author: Peter Braude, Virginia Bolton, and Stephen Moore
+  short_author: Braude, Bolton, and Moore
+  title: Human Gene Expression First Occurs between the Four- and Eight-Cell Stages of Preimplantation Development
+  short_title: Human Gene Expression
+  container: Nature
+  volume: 332
+  issue: 6163
+  year: 1988
+  pages: 459–61
+  doi: 10.1038/332459a0
+  origin: gapfill
+asami2022:
+  type: article
+  author: Maki Asami et al.
+  short_author: Asami et al.
+  title: Human Embryonic Genome Activation Initiates at the One-Cell Stage
+  short_title: Human Embryonic Genome Activation
+  container: Cell Stem Cell
+  volume: 29
+  issue: 2
+  year: 2022
+  pages: 209–16
+  doi: 10.1016/j.stem.2021.11.012
+  origin: gapfill
+edelstein1943:
+  type: book
+  author: Ludwig Edelstein
+  short_author: Edelstein
+  title: 'The Hippocratic Oath: Text, Translation and Interpretation'
+  short_title: Hippocratic Oath
+  place: Baltimore
+  publisher: Johns Hopkins Press
+  year: 1943
+  origin: gapfill
+humphrey1977:
+  type: web
+  author: Hubert H. Humphrey
+  short_author: Humphrey
+  title: Remarks at the Dedication of the Hubert H. Humphrey Building, Washington, DC, November 1, 1977
+  short_title: Remarks at the Dedication
+  container: 'Congressional Record 123 (November 4, 1977): 37287'
+  year: 1977
+  origin: gapfill
+  verify: Record page from a secondary compilation; confirm on govinfo.gov
+plutarchlycurgus:
+  type: classical
+  author: Plutarch
+  short_author: Plutarch
+  title: Life of Lycurgus
+  short_title: Lycurgus
+  origin: gapfill
+dionysius:
+  type: classical
+  author: Dionysius of Halicarnassus
+  short_author: Dionysius of Halicarnassus
+  title: Roman Antiquities
+  short_title: Roman Antiquities
+  origin: gapfill
+kevles1985:
+  type: book
+  author: Daniel J. Kevles
+  short_author: Kevles
+  title: 'In the Name of Eugenics: Genetics and the Uses of Human Heredity'
+  short_title: In the Name of Eugenics
+  place: New York
+  publisher: Knopf
+  year: 1985
+  origin: gapfill
+buckvbell:
+  type: case
+  title: Buck v. Bell
+  short_author: Buck v. Bell
+  short_title: 274 U.S.
+  container: 274 U.S. 200
+  year: 1927
+  origin: gapfill
+aquinasST:
+  type: classical
+  author: Thomas Aquinas
+  short_author: Aquinas
+  title: Summa Theologiae
+  short_title: Summa Theologiae
+  origin: gapfill
+aquinasSCG:
+  type: classical
+  author: Thomas Aquinas
+  short_author: Aquinas
+  title: Summa contra Gentiles
+  short_title: Summa contra Gentiles
+  origin: gapfill
+aristotleHA:
+  type: classical
+  author: Aristotle
+  short_author: Aristotle
+  title: History of Animals
+  short_title: History of Animals
+  origin: gapfill
+kantgroundwork:
+  type: book
+  author: Immanuel Kant
+  short_author: Kant
+  title: Groundwork of the Metaphysics of Morals
+  short_title: Groundwork
+  translator: Mary Gregor and Jens Timmermann
+  edition: rev. ed.
+  place: Cambridge
+  publisher: Cambridge University Press
+  year: 2012
+  origin: gapfill
+tooley1972:
+  type: article
+  author: Michael Tooley
+  short_author: Tooley
+  title: Abortion and Infanticide
+  short_title: Abortion and Infanticide
+  container: Philosophy & Public Affairs
+  volume: 2
+  issue: 1
+  year: 1972
+  pages: 37–65
+  origin: gapfill
+singer2011:
+  type: book
+  author: Peter Singer
+  short_author: Singer
+  title: Practical Ethics
+  short_title: Practical Ethics
+  edition: 3rd ed.
+  place: Cambridge
+  publisher: Cambridge University Press
+  year: 2011
+  origin: gapfill
+giubilini2013:
+  type: article
+  author: Alberto Giubilini and Francesca Minerva
+  short_author: Giubilini and Minerva
+  title: 'After-Birth Abortion: Why Should the Baby Live?'
+  short_title: After-Birth Abortion
+  container: Journal of Medical Ethics
+  volume: 39
+  issue: 5
+  year: 2013
+  pages: 261–63
+  doi: 10.1136/medethics-2011-100411
+  origin: gapfill
+digest:
+  type: classical
+  author: Justinian
+  short_author: Justinian
+  title: Digest
+  short_title: Digest
+  origin: gapfill
+blackstone1765:
+  type: book
+  author: William Blackstone
+  short_author: Blackstone
+  title: Commentaries on the Laws of England
+  short_title: Commentaries
+  edition: vol. 1
+  place: Oxford
+  publisher: Clarendon Press
+  year: 1765
+  origin: gapfill
+roe1973:
+  type: case
+  title: Roe v. Wade
+  short_author: Roe v. Wade
+  short_title: 410 U.S.
+  container: 410 U.S. 113
+  year: 1973
+  origin: gapfill
+miki2013:
+  type: article
+  author: Kiyoshi Miki and David E. Clapham
+  short_author: Miki and Clapham
+  title: Rheotaxis Guides Mammalian Sperm
+  short_title: Rheotaxis Guides Mammalian Sperm
+  container: Current Biology
+  volume: '23'
+  issue: '6'
+  year: 2013
+  pages: 443–452
+  doi: 10.1016/j.cub.2013.02.007
+  origin: gapfill
+bahat2003:
+  type: article
+  author: Anat Bahat et al.
+  short_author: Bahat et al.
+  title: 'Thermotaxis of Mammalian Sperm Cells: A Potential Navigation Mechanism in the Female Genital Tract'
+  short_title: Thermotaxis of Mammalian Sperm Cells
+  container: Nature Medicine
+  volume: '9'
+  issue: '2'
+  year: 2003
+  pages: 149–150
+  doi: 10.1038/nm0203-149
+  origin: gapfill
+lishko2011:
+  type: article
+  author: Polina V. Lishko, Inna L. Botchkina, and Yuriy Kirichok
+  short_author: Lishko, Botchkina, and Kirichok
+  title: Progesterone Activates the Principal Ca2+ Channel of Human Sperm
+  short_title: Progesterone Activates the Principal Ca2+ Channel
+  container: Nature
+  volume: '471'
+  issue: '7338'
+  year: 2011
+  pages: 387–391
+  doi: 10.1038/nature09767
+  origin: gapfill
+suarez2006:
+  type: article
+  author: S.S. Suarez and A. A. Pacey
+  short_author: Suarez and Pacey
+  title: Sperm Transport in the Female Reproductive Tract
+  short_title: Sperm Transport in the Female Reproductive Tract
+  container: Human Reproduction Update
+  volume: '12'
+  issue: '1'
+  year: 2006
+  pages: 23–37
+  doi: 10.1093/humupd/dmi047
+  origin: gapfill
+krisfalusi2006:
+  type: article
+  author: Michelle Krisfalusi et al.
+  short_author: Krisfalusi et al.
+  title: Multiple Glycolytic Enzymes Are Tightly Bound to the Fibrous Sheath of Mouse Spermatozoa
+  short_title: Multiple Glycolytic Enzymes
+  container: Biology of Reproduction
+  volume: '75'
+  issue: '2'
+  year: 2006
+  pages: 270–278
+  doi: 10.1095/biolreprod.105.049684
+  origin: brief
+gardner1996:
+  type: article
+  author: David K. Gardner et al.
+  short_author: Gardner et al.
+  title: 'Environment of the Preimplantation Human Embryo in Vivo: Metabolite Analysis of Oviduct and Uterine Fluids and Metabolism of Cumulus Cells'
+  short_title: Environment of the Preimplantation Human Embryo
+  container: Fertility and Sterility
+  volume: '65'
+  issue: '2'
+  year: 1996
+  pages: 349–353
+  doi: 10.1016/s0015-0282(16)58097-2
+  origin: brief
+suarez2008:
+  type: article
+  author: S. S. Suarez
+  short_author: Suarez
+  title: Control of Hyperactivation in Sperm
+  short_title: Control of Hyperactivation in Sperm
+  container: Human Reproduction Update
+  volume: '14'
+  issue: '6'
+  year: 2008
+  pages: 647–657
+  doi: 10.1093/humupd/dmn029
+  origin: brief
+hyde2016:
+  type: article
+  author: Kassie J. Hyde and Danny J. Schust
+  short_author: Hyde and Schust
+  title: 'Immunologic Challenges of Human Reproduction: an Evolving Story'
+  short_title: Immunologic Challenges of Human Reproduction
+  container: Fertility and Sterility
+  volume: '106'
+  issue: '3'
+  year: 2016
+  pages: 499–510
+  doi: 10.1016/j.fertnstert.2016.07.1073
+  origin: brief
+suarez2016:
+  type: article
+  author: Susan S. Suarez
+  short_author: Suarez
+  title: Mammalian Sperm Interactions with the Female Reproductive Tract
+  short_title: Sperm Interactions with the Female Reproductive Tract
+  container: Cell and Tissue Research
+  volume: '363'
+  issue: '1'
+  year: 2016
+  pages: 185–194
+  doi: 10.1007/s00441-015-2244-2
+  origin: gapfill
+pugamolina2018:
+  type: article
+  author: Lis C. Puga Molina et al.
+  short_author: Puga Molina et al.
+  title: Molecular Basis of Human Sperm Capacitation
+  short_title: Molecular Basis of Human Sperm Capacitation
+  container: Frontiers in Cell and Developmental Biology
+  volume: '6'
+  year: 2018
+  pages: '72'
+  doi: 10.3389/fcell.2018.00072
+  origin: gapfill
+miller1992:
+  type: article
+  author: David J. Miller, Mary B. Macek, and Barry D. Shur
+  short_author: Miller, Macek, and Shur
+  title: Complementarity Between Sperm Surface β-1,4-Galactosyltransferase and Egg-coat ZP3 Mediates Sperm–egg Binding
+  short_title: Complementarity Between Sperm Surface Β-l,4-galactosyl-transferase
+  container: Nature
+  volume: '357'
+  issue: '6379'
+  year: 1992
+  pages: 589–593
+  doi: 10.1038/357589a0
+  origin: gapfill
+hirose2020:
+  type: article
+  author: Michiko Hirose et al.
+  short_author: Hirose et al.
+  title: Acrosin Is Essential for Sperm Penetration Through the Zona Pellucida in Hamsters
+  short_title: Acrosin Is Essential for Sperm Penetration
+  container: Proceedings of the National Academy of Sciences
+  volume: '117'
+  issue: '5'
+  year: 2020
+  pages: 2513–2518
+  doi: 10.1073/pnas.1917595117
+  origin: gapfill
+tardif2010:
+  type: article
+  author: Steve Tardif et al.
+  short_author: Tardif et al.
+  title: Zonadhesin Is Essential for Species Specificity of Sperm Adhesion to the Egg Zona Pellucida
+  short_title: Zonadhesin Is Essential for Species Specificity
+  container: Journal of Biological Chemistry
+  volume: '285'
+  issue: '32'
+  year: 2010
+  pages: 24863–24870
+  doi: 10.1074/jbc.m110.123125
+  origin: gapfill
+inoue2005:
+  type: article
+  author: Naokazu Inoue et al.
+  short_author: Inoue et al.
+  title: The Immunoglobulin Superfamily Protein Izumo Is Required for Sperm to Fuse with Eggs
+  short_title: The Immunoglobulin Superfamily Protein Izumo
+  container: Nature
+  volume: '434'
+  issue: '7030'
+  year: 2005
+  pages: 234–238
+  doi: 10.1038/nature03362
+  origin: gapfill
+bianchi2014:
+  type: article
+  author: Enrica Bianchi et al.
+  short_author: Bianchi et al.
+  title: Juno Is the Egg Izumo Receptor and Is Essential for Mammalian Fertilization
+  short_title: Juno Is the Egg Izumo Receptor
+  container: Nature
+  volume: '508'
+  issue: '7497'
+  year: 2014
+  pages: 483–487
+  doi: 10.1038/nature13203
+  origin: brief
+lenaour2000:
+  type: article
+  author: François Le Naour et al.
+  short_author: Le Naour et al.
+  title: Severely Reduced Female Fertility in CD9-Deficient Mice
+  short_title: Severely Reduced Female Fertility
+  container: Science
+  volume: '287'
+  issue: '5451'
+  year: 2000
+  pages: 319–321
+  doi: 10.1126/science.287.5451.319
+  origin: gapfill
+rival2019:
+  type: article
+  author: Claudia M. Rival et al.
+  short_author: Rival et al.
+  title: Phosphatidylserine on Viable Sperm and Phagocytic Machinery in Oocytes Regulate Mammalian Fertilization
+  short_title: Phosphatidylserine on Viable Sperm
+  container: Nature Communications
+  volume: '10'
+  issue: '1'
+  year: 2019
+  pages: '4456'
+  doi: 10.1038/s41467-019-12406-z
+  origin: brief
+saunders2002:
+  type: article
+  author: Christopher M. Saunders et al.
+  short_author: Saunders et al.
+  title: 'PLCζ: a Sperm-specific Trigger of Ca2+ Oscillations in Eggs and Embryo Development'
+  short_title: PLCζ
+  container: Development
+  volume: '129'
+  issue: '15'
+  year: 2002
+  pages: 3533–3544
+  doi: 10.1242/dev.129.15.3533
+  origin: brief
+glabe1977:
+  type: article
+  author: Charles G. Glabe and Victor D. Vacquier
+  short_author: Glabe and Vacquier
+  title: Species Specific Agglutination of Eggs by Bindin Isolated from Sea Urchin Sperm
+  short_title: Species Specific Agglutination of Eggs
+  container: Nature
+  volume: '267'
+  issue: '5614'
+  year: 1977
+  pages: 836–838
+  doi: 10.1038/267836a0
+  origin: brief
+aagaard2013:
+  type: article
+  author: Jan E. Aagaard et al.
+  short_author: Aagaard et al.
+  title: Duplicate Abalone Egg Coat Proteins Bind Sperm Lysin Similarly, but Evolve Oppositely, Consistent with Molecular Mimicry at Fertilization
+  short_title: Duplicate Abalone Egg Coat Proteins
+  container: PLoS Genetics
+  volume: '9'
+  issue: '2'
+  year: 2013
+  pages: e1003287
+  doi: 10.1371/journal.pgen.1003287
+  origin: brief
+swanson2002:
+  type: article
+  author: Willie J. Swanson and Victor D. Vacquier
+  short_author: Swanson and Vacquier
+  title: The Rapid Evolution of Reproductive Proteins
+  short_title: Rapid Evolution of Reproductive Proteins
+  container: Nature Reviews Genetics
+  volume: '3'
+  issue: '2'
+  year: 2002
+  pages: 137–144
+  doi: 10.1038/nrg733
+  origin: gapfill
+herberg2018:
+  type: article
+  author: Sarah Herberg et al.
+  short_author: Herberg et al.
+  title: The Ly6/uPAR Protein Bouncer Is Necessary and Sufficient for Species-specific Fertilization
+  short_title: Ly6/uPAR Protein Bouncer
+  container: Science
+  volume: '361'
+  issue: '6406'
+  year: 2018
+  pages: 1029–1033
+  doi: 10.1126/science.aat7113
+  origin: gapfill
+vondrakova2022:
+  type: article
+  author: Jana Vondrakova et al.
+  short_author: Vondrakova et al.
+  title: MAIA, Fc Receptor–like 3, Supersedes JUNO as IZUMO1 Receptor During Human Fertilization
+  short_title: MAIA, Fc Receptor–like 3
+  container: Science Advances
+  volume: '8'
+  issue: '36'
+  year: 2022
+  pages: eabn0047
+  doi: 10.1126/sciadv.abn0047
+  origin: brief
+kong2012:
+  type: article
+  author: Augustine Kong et al.
+  short_author: Kong et al.
+  title: Rate of De Novo Mutations and the Importance of Father’s Age to Disease Risk
+  short_title: Rate of De Novo Mutations
+  container: Nature
+  volume: '488'
+  issue: '7412'
+  year: 2012
+  pages: 471–475
+  doi: 10.1038/nature11396
+  origin: gapfill
+halldorsson2019:
+  type: article
+  author: Bjarni V. Halldorsson et al.
+  short_author: Halldorsson et al.
+  title: Characterizing Mutagenic Effects of Recombination Through a Sequence-level Genetic Map
+  short_title: Characterizing Mutagenic Effects of Recombination
+  container: Science
+  volume: '363'
+  issue: '6425'
+  year: 2019
+  pages: eaau1043
+  doi: 10.1126/science.aau1043
+  origin: gapfill
+burkart2012:
+  type: article
+  author: Anna D. Burkart et al.
+  short_author: Burkart et al.
+  title: Ovastacin, a Cortical Granule Protease, Cleaves ZP2 in the Zona Pellucida to Prevent Polyspermy
+  short_title: Ovastacin
+  container: Journal of Cell Biology
+  volume: '197'
+  issue: '1'
+  year: 2012
+  pages: 37–44
+  doi: 10.1083/jcb.201112094
+  origin: brief
+duncan2016:
+  type: article
+  author: Francesca E. Duncan et al.
+  short_author: Duncan et al.
+  title: The Zinc Spark Is an Inorganic Signature of Human Egg Activation
+  short_title: Zinc Spark
+  container: Scientific Reports
+  volume: '6'
+  issue: '1'
+  year: 2016
+  pages: '24737'
+  doi: 10.1038/srep24737
+  origin: gapfill
+loppin2005:
+  type: article
+  author: Benjamin Loppin et al.
+  short_author: Loppin et al.
+  title: The Histone H3.3 Chaperone HIRA Is Essential for Chromatin Assembly in the Male Pronucleus
+  short_title: The Histone H3.3 Chaperone HIRA
+  container: Nature
+  volume: '437'
+  issue: '7063'
+  year: 2005
+  pages: 1386–1390
+  doi: 10.1038/nature04059
+  origin: gapfill
+fishman2018:
+  type: article
+  author: Emily L. Fishman et al.
+  short_author: Fishman et al.
+  title: A Novel Atypical Sperm Centriole Is Functional During Human Fertilization
+  short_title: A Novel Atypical Sperm Centriole
+  container: Nature Communications
+  volume: '9'
+  issue: '1'
+  year: 2018
+  pages: '2210'
+  doi: 10.1038/s41467-018-04678-8
+  origin: gapfill
+gu2011:
+  type: article
+  author: Tian-Peng Gu et al.
+  short_author: Gu et al.
+  title: The Role of Tet3 DNA Dioxygenase in Epigenetic Reprogramming by Oocytes
+  short_title: Role of Tet3 DNA Dioxygenase
+  container: Nature
+  volume: '477'
+  issue: '7366'
+  year: 2011
+  pages: 606–610
+  doi: 10.1038/nature10443
+  origin: gapfill
+wossidlo2011:
+  type: article
+  author: Mark Wossidlo et al.
+  short_author: Wossidlo et al.
+  title: 5-Hydroxymethylcytosine in the Mammalian Zygote Is Linked with Epigenetic Reprogramming
+  short_title: 5-Hydroxymethylcytosine in the Mammalian Zygote
+  container: Nature Communications
+  volume: '2'
+  issue: '1'
+  year: 2011
+  pages: '241'
+  doi: 10.1038/ncomms1240
+  origin: brief
+nakamura2012:
+  type: article
+  author: Toshinobu Nakamura et al.
+  short_author: Nakamura et al.
+  title: PGC7 Binds Histone H3K9me2 to Protect Against Conversion of 5mC to 5hmC in Early Embryos
+  short_title: PGC7 Binds Histone H3K9me2
+  container: Nature
+  volume: '486'
+  issue: '7403'
+  year: 2012
+  pages: 415–419
+  doi: 10.1038/nature11093
+  origin: brief
+guo2014:
+  type: article
+  author: Hongshan Guo et al.
+  short_author: Guo et al.
+  title: The DNA Methylation Landscape of Human Early Embryos
+  short_title: DNA Methylation Landscape
+  container: Nature
+  volume: '511'
+  issue: '7511'
+  year: 2014
+  pages: 606–610
+  doi: 10.1038/nature13544
+  origin: brief
+capmany1996:
+  type: article
+  author: Gemma Capmany et al.
+  short_author: Capmany et al.
+  title: The Timing of Pronuclear Formation, DNA Synthesis and Cleavage in the Human 1-cell Embryo
+  short_title: Timing of Pronuclear Formation
+  container: Molecular Human Reproduction
+  volume: '2'
+  issue: '5'
+  year: 1996
+  pages: 299–306
+  doi: 10.1093/molehr/2.5.299
+  origin: brief
+niakan2012:
+  type: article
+  author: Kathy K. Niakan et al.
+  short_author: Niakan et al.
+  title: Human Pre-implantation Embryo Development
+  short_title: Human Pre-implantation Embryo Development
+  container: Development
+  volume: '139'
+  issue: '5'
+  year: 2012
+  pages: 829–841
+  doi: 10.1242/dev.060426
+  origin: brief
+vassena2011:
+  type: article
+  author: Rita Vassena et al.
+  short_author: Vassena et al.
+  title: Waves of Early Transcriptional Activation and Pluripotency Program Initiation During Human Preimplantation Development
+  short_title: Waves of Early Transcriptional Activation
+  container: Development
+  volume: '138'
+  issue: '17'
+  year: 2011
+  pages: 3699–3709
+  doi: 10.1242/dev.064741
+  origin: gapfill
+nishioka2009:
+  type: article
+  author: Noriyuki Nishioka et al.
+  short_author: Nishioka et al.
+  title: The Hippo Signaling Pathway Components Lats and Yap Pattern Tead4 Activity to Distinguish Mouse Trophectoderm from Inner Cell Mass
+  short_title: The Hippo Signaling Pathway Components
+  container: Developmental Cell
+  volume: '16'
+  issue: '3'
+  year: 2009
+  pages: 398–410
+  doi: 10.1016/j.devcel.2009.02.003
+  origin: gapfill
+gerri2020:
+  type: article
+  author: Claudia Gerri et al.
+  short_author: Gerri et al.
+  title: Initiation of a Conserved Trophectoderm Program in Human, Cow and Mouse Embryos
+  short_title: Initiation of a Conserved Trophectoderm
+  container: Nature
+  volume: '587'
+  issue: '7834'
+  year: 2020
+  pages: 443–447
+  doi: 10.1038/s41586-020-2759-x
+  origin: gapfill
+hardy1989:
+  type: article
+  author: Kate Hardy, Alan H. Handyside, and Robert M. L. Winston
+  short_author: Hardy, Handyside, and Winston
+  title: 'The Human Blastocyst: Cell Number, Death and Allocation During Late Preimplantation Development in Vitro'
+  short_title: The Human Blastocyst
+  container: Development
+  volume: '107'
+  issue: '3'
+  year: 1989
+  pages: 597–604
+  doi: 10.1242/dev.107.3.597
+  origin: gapfill
+wilcox1999:
+  type: article
+  author: Allen J. Wilcox, Donna Day Baird, and Clarice R. Weinberg
+  short_author: Wilcox, Baird, and Weinberg
+  title: Time of Implantation of the Conceptus and Loss of Pregnancy
+  short_title: Time of Implantation
+  container: New England Journal of Medicine
+  volume: '340'
+  issue: '23'
+  year: 1999
+  pages: 1796–1799
+  doi: 10.1056/nejm199906103402304
+  origin: gapfill
+stewart1992:
+  type: article
+  author: Colin L. Stewart et al.
+  short_author: Stewart et al.
+  title: Blastocyst Implantation Depends on Maternal Expression of Leukaemia Inhibitory Factor
+  short_title: Blastocyst Implantation Depends on Maternal Expression
+  container: Nature
+  volume: '359'
+  issue: '6390'
+  year: 1992
+  pages: 76–79
+  doi: 10.1038/359076a0
+  origin: gapfill
+cha2012:
+  type: article
+  author: Jeeyeon Cha, Xiaofei Sun, and Sudhansu K Dey
+  short_author: Cha, Sun, and Dey
+  title: 'Mechanisms of Implantation: Strategies for Successful Pregnancy'
+  short_title: Mechanisms of Implantation
+  container: Nature Medicine
+  volume: '18'
+  issue: '12'
+  year: 2012
+  pages: 1754–1767
+  doi: 10.1038/nm.3012
+  origin: gapfill
+deglincerti2016:
+  type: article
+  author: Alessia Deglincerti et al.
+  short_author: Deglincerti et al.
+  title: Self-organization of the in Vitro Attached Human Embryo
+  short_title: Self-organization of the in Vitro Attached Human Embryo
+  container: Nature
+  volume: '533'
+  issue: '7602'
+  year: 2016
+  pages: 251–254
+  doi: 10.1038/nature17948
+  origin: brief
+rossant2022:
+  type: article
+  author: Janet Rossant and Patrick P.L. Tam
+  short_author: Rossant and Tam
+  title: 'Early Human Embryonic Development: Blastocyst Formation to Gastrulation'
+  short_title: Early Human Embryonic Development
+  container: Developmental Cell
+  volume: '57'
+  issue: '2'
+  year: 2022
+  pages: 152–165
+  doi: 10.1016/j.devcel.2021.12.022
+  origin: brief
+tyser2021:
+  type: article
+  author: Richard C. V. Tyser et al.
+  short_author: Tyser et al.
+  title: Single-cell Transcriptomic Characterization of a Gastrulating Human Embryo
+  short_title: Single-cell Transcriptomic Characterization
+  container: Nature
+  volume: '600'
+  issue: '7888'
+  year: 2021
+  pages: 285–289
+  doi: 10.1038/s41586-021-04158-y
+  origin: gapfill
+ziomek1980:
+  type: article
+  author: C.A. Ziomek and M.H. Johnson
+  short_author: Ziomek and Johnson
+  title: Cell Surface Interaction Induces Polarization of Mouse 8-cell Blastomeres at Compaction
+  short_title: Cell Surface Interaction Induces Polarization
+  container: Cell
+  volume: '21'
+  issue: '3'
+  year: 1980
+  pages: 935–942
+  doi: 10.1016/0092-8674(80)90457-2
+  origin: brief
+palmerola2022:
+  type: article
+  author: Katherine L. Palmerola et al.
+  short_author: Palmerola et al.
+  title: Replication Stress Impairs Chromosome Segregation and Preimplantation Development in Human Embryos
+  short_title: Replication Stress Impairs Chromosome Segregation
+  container: Cell
+  volume: '185'
+  issue: '16'
+  year: 2022
+  pages: 2988–3007.e20
+  doi: 10.1016/j.cell.2022.06.028
+  origin: collection
+sathananthan1996:
+  type: article
+  author: A.H. Sathananthan et al.
+  short_author: Sathananthan et al.
+  title: 'The Sperm Centriole: Its Inheritance, Replication and Perpetuation in Early Human Embryos'
+  short_title: The Sperm Centriole
+  container: Human Reproduction
+  volume: '11'
+  issue: '2'
+  year: 1996
+  pages: 345–356
+  doi: 10.1093/humrep/11.2.345
+  origin: collection
+inoue2025:
+  type: article
+  author: Naokazu Inoue
+  short_author: Inoue
+  title: Molecular Mechanisms Leading to Gamete Fusion
+  short_title: Molecular Mechanisms Leading to Gamete Fusion
+  container: Fukushima Journal Of Medical Science
+  volume: '71'
+  issue: '3'
+  year: 2025
+  pages: 141–145
+  doi: 10.5387/fms.24-00046
+  origin: collection
+deneke2021:
+  type: article
+  author: Victoria E. Deneke and Andrea Pauli
+  short_author: Deneke and Pauli
+  title: 'The Fertilization Enigma: How Sperm and Egg Fuse'
+  short_title: The Fertilization Enigma
+  container: Annual Review of Cell and Developmental Biology
+  volume: '37'
+  issue: '1'
+  year: 2021
+  pages: 391–414
+  doi: 10.1146/annurev-cellbio-120219-021751
+  origin: collection
+klinovska2016:
+  type: article
+  author: Enrica Bianchi and Gavin J. Wright
+  short_author: Bianchi and Wright
+  title: 'Sperm Meets Egg: The Genetics of Mammalian Fertilization'
+  short_title: Sperm Meets Egg
+  container: Annual Review of Genetics
+  volume: '50'
+  issue: '1'
+  year: 2016
+  pages: 93–111
+  doi: 10.1146/annurev-genet-121415-121834
+  origin: collection
+bianchi2022:
+  type: article
+  author: Enrica Bianchi, Maria Jimenez-Movilla, and Amber R. Krauchunas
+  short_author: Bianchi, Jimenez-Movilla, and Krauchunas
+  title: 'Editorial: Fertilization in the Spotlight: Dynamics and Mechanisms of Sperm-egg Interaction'
+  short_title: Editorial
+  container: Frontiers in Cell and Developmental Biology
+  volume: '10'
+  year: 2022
+  pages: '993865'
+  doi: 10.3389/fcell.2022.993865
+  origin: collection
+uzbekov2023:
+  type: article
+  author: Rustem Uzbekov et al.
+  short_author: Uzbekov et al.
+  title: Centrosome Formation in the Bovine Early Embryo
+  short_title: Centrosome Formation in the Bovine
+  container: Cells
+  volume: '12'
+  issue: '9'
+  year: 2023
+  pages: '1335'
+  doi: 10.3390/cells12091335
+  origin: collection
+amargant2021:
+  type: article
+  author: Farners Amargant et al.
+  short_author: Amargant et al.
+  title: The Human Sperm Basal Body Is a Complex Centrosome Important for Embryo Preimplantation Development
+  short_title: The Human Sperm Basal Body
+  container: Molecular Human Reproduction
+  volume: '27'
+  issue: '11'
+  year: 2021
+  pages: gaab062
+  doi: 10.1093/molehr/gaab062
+  origin: collection
+satouh2018:
+  type: article
+  author: Yuhkoh Satouh and Masahito Ikawa
+  short_author: Satouh and Ikawa
+  title: New Insights into the Molecular Events of Mammalian Fertilization
+  short_title: New Insights into the Molecular Events
+  container: Trends in Biochemical Sciences
+  volume: '43'
+  issue: '10'
+  year: 2018
+  pages: 818–828
+  doi: 10.1016/j.tibs.2018.08.006
+  origin: collection
+spermnav2025:
+  type: article
+  author: Michael Eisenbach
+  short_author: Eisenbach
+  title: 'Sperm Navigation in Humans: a Concerted Action of Multiple Means'
+  short_title: Sperm Navigation in Humans
+  container: Communications Biology
+  volume: '8'
+  issue: '1'
+  year: 2025
+  pages: '923'
+  doi: 10.1038/s42003-025-08358-4
+  origin: collection
+sargent2012:
+  type: chapter
+  author: Ian Sargent
+  short_author: Sargent
+  title: Reproductive Immunology
+  short_title: Reproductive Immunology
+  container: Textbook of Clinical Embryology
+  year: 2013
+  pages: 79–88
+  doi: 10.1017/cbo9781139192736.011
+  origin: collection
+  publisher: Cambridge University Press
+  editor: Kevin Coward and Dagan Wells
+  place: Cambridge
+ono2024:
+  type: article
+  author: Yuki Ono et al.
+  short_author: Ono et al.
+  title: Shape of the First Mitotic Spindles Impacts Multinucleation in Human Embryos
+  short_title: Shape of the First Mitotic Spindles
+  container: Nature Communications
+  volume: '15'
+  issue: '1'
+  year: 2024
+  pages: '5381'
+  doi: 10.1038/s41467-024-49815-8
+  origin: collection
+porokh2024:
+  type: article
+  author: Volodymyr Porokh et al.
+  short_author: Porokh et al.
+  title: Zygotic Spindle Orientation Defines Cleavage Pattern and Nuclear Status of Human Embryos
+  short_title: Zygotic Spindle Orientation
+  container: Nature Communications
+  volume: '15'
+  issue: '1'
+  year: 2024
+  pages: '6369'
+  doi: 10.1038/s41467-024-50732-z
+  origin: collection
+loseva2024:
+  type: article
+  author: Polina A. Loseva and Vadim N. Gladyshev
+  short_author: Loseva and Gladyshev
+  title: The Beginning of Becoming a Human
+  short_title: Beginning of Becoming a Human
+  container: Aging
+  year: 2024
+  doi: 10.18632/aging.205824
+  origin: collection
+miller2024:
+  type: article
+  author: David J. Miller
+  short_author: Miller
+  title: 'Sperm in the Mammalian Female Reproductive Tract: Surfing Through the Tract to Try to Beat the Odds'
+  short_title: Sperm in the Mammalian Female Reproductive Tract
+  container: Annual Review of Animal Biosciences
+  volume: '12'
+  issue: '1'
+  year: 2024
+  pages: 301–319
+  doi: 10.1146/annurev-animal-021022-040629
+  origin: collection
+oliva2006:
+  type: article
+  author: Rafael Oliva
+  short_author: Oliva
+  title: Protamines and Male Infertility
+  short_title: Protamines and Male Infertility
+  container: Human Reproduction Update
+  volume: '12'
+  issue: '4'
+  year: 2006
+  pages: 417–435
+  doi: 10.1093/humupd/dml009
+  origin: gapfill
+wilcox1995:
+  type: article
+  author: Allen J. Wilcox, Clarice R. Weinberg, and Donna D. Baird
+  short_author: Wilcox, Weinberg, and Baird
+  title: Timing of Sexual Intercourse in Relation to Ovulation — Effects on the Probability of Conception, Survival of the Pregnancy, and Sex of the Baby
+  short_title: Timing of Sexual Intercourse
+  container: New England Journal of Medicine
+  volume: '333'
+  issue: '23'
+  year: 1995
+  pages: 1517–1521
+  doi: 10.1056/nejm199512073332301
+  origin: gapfill
+robertson2005:
+  type: article
+  author: Sarah A. Robertson
+  short_author: Robertson
+  title: Seminal Plasma and Male Factor Signalling in the Female Reproductive Tract
+  short_title: Seminal Plasma and Male Factor Signalling
+  container: Cell and Tissue Research
+  volume: '322'
+  issue: '1'
+  year: 2005
+  pages: 43–52
+  doi: 10.1007/s00441-005-1127-3
+  origin: gapfill
+whitaker2006:
+  type: article
+  author: Michael Whitaker
+  short_author: Whitaker
+  title: Calcium at Fertilization and in Early Development
+  short_title: Calcium at Fertilization
+  container: Physiological Reviews
+  volume: '86'
+  issue: '1'
+  year: 2006
+  pages: 25–88
+  doi: 10.1152/physrev.00023.2005
+  origin: gapfill
+bianconi2013:
+  type: article
+  author: Eva Bianconi et al.
+  short_author: Bianconi et al.
+  title: An Estimation of the Number of Cells in the Human Body
+  short_title: Number of Cells in the Human Body
+  container: Annals of Human Biology
+  volume: '40'
+  issue: '6'
+  year: 2013
+  pages: 463–471
+  doi: 10.3109/03014460.2013.807878
+  origin: gapfill
+ofarrell2004:
+  type: article
+  author: Patrick H. O'Farrell, Jason Stumpff, and Tin Tin Su
+  short_author: O'Farrell, Stumpff, and Tin Su
+  title: 'Embryonic Cleavage Cycles: How Is a Mouse Like a Fly?'
+  short_title: Embryonic Cleavage Cycles
+  container: Current Biology
+  volume: '14'
+  issue: '1'
+  year: 2004
+  pages: R35–R45
+  doi: 10.1016/j.cub.2003.12.022
+  origin: gapfill
+pereagomez2002:
+  type: article
+  author: Aitana Perea-Gomez et al.
+  short_author: Perea-Gomez et al.
+  title: Nodal Antagonists in the Anterior Visceral Endoderm Prevent the Formation of Multiple Primitive Streaks
+  short_title: Nodal Antagonists
+  container: Developmental Cell
+  volume: '3'
+  issue: '5'
+  year: 2002
+  pages: 745–756
+  doi: 10.1016/s1534-5807(02)00321-0
+  origin: brief
+bianchiwright2015:
+  type: article
+  author: Enrica Bianchi and Gavin J. Wright
+  short_author: Bianchi and Wright
+  title: 'Cross-species Fertilization: the Hamster Egg Receptor, Juno, Binds the Human Sperm Ligand, Izumo1'
+  short_title: Cross-species Fertilization
+  container: 'Philosophical Transactions of the Royal Society B: Biological Sciences'
+  volume: '370'
+  issue: '1661'
+  year: 2015
+  pages: '20140101'
+  doi: 10.1098/rstb.2014.0101
+  origin: brief
+maiacounter:
+  type: article
+  author: Enrica Bianchi et al.
+  short_author: Bianchi et al.
+  title: No Evidence for a Direct Extracellular Interaction Between Human Fc Receptor–like 3 (MAIA) and the Sperm Ligand IZUMO1
+  short_title: No Evidence for a Direct Extracellular Interaction
+  container: Science Advances
+  volume: '10'
+  issue: '8'
+  year: 2024
+  pages: eadk6352
+  doi: 10.1126/sciadv.adk6352
+  origin: gapfill
+sharkey2012:
+  type: article
+  author: David J Sharkey et al.
+  short_author: Sharkey et al.
+  title: TGF-β Mediates Proinflammatory Seminal Fluid Signaling in Human Cervical Epithelial Cells
+  short_title: TGF-β Mediates Proinflammatory Seminal Fluid
+  container: The Journal of Immunology
+  volume: '189'
+  issue: '2'
+  year: 2012
+  pages: 1024–1035
+  doi: 10.4049/jimmunol.1200005
+  origin: gapfill
+deblas2002:
+  type: article
+  author: Claudia N. Tomes et al.
+  short_author: Tomes et al.
+  title: SNARE Complex Assembly Is Required for Human Sperm Acrosome Reaction
+  short_title: SNARE Complex Assembly Is Required
+  container: Developmental Biology
+  volume: '243'
+  issue: '2'
+  year: 2002
+  pages: 326–338
+  doi: 10.1006/dbio.2002.0567
+  origin: brief
+blakeley2015:
+  type: article
+  author: Paul Blakeley et al.
+  short_author: Blakeley et al.
+  title: Defining the Three Cell Lineages of the Human Blastocyst by Single-cell RNA-seq
+  short_title: Defining the Three Cell Lineages
+  container: Development
+  volume: '142'
+  issue: '18'
+  year: 2015
+  pages: 3151–3165
+  doi: 10.1242/dev.123547
+  origin: gapfill
+harrison2024:
+  type: article
+  author: Leonard C. Harrison et al.
+  short_author: Harrison et al.
+  title: Soluble CD52 Mediates Immune Suppression by Human Seminal Fluid
+  short_title: Soluble CD52 Mediates Immune Suppression
+  container: Frontiers in Immunology
+  volume: '15'
+  year: 2024
+  pages: '1497889'
+  doi: 10.3389/fimmu.2024.1497889
+  origin: brief
+mannowetz2012:
+  type: article
+  author: Nadja Mannowetz, Petra Wandernoth, and Gunther Wennemuth
+  short_author: Mannowetz, Wandernoth, and Wennemuth
+  title: Basigin Interacts with Both MCT1 and MCT2 in Murine Spermatozoa
+  short_title: Basigin Interacts with Both MCT1 and MCT2
+  container: Journal of Cellular Physiology
+  volume: '227'
+  issue: '5'
+  year: 2012
+  pages: 2154–2162
+  doi: 10.1002/jcp.22949
+  origin: brief
+shahbazi2016:
+  type: article
+  author: Marta N. Shahbazi et al.
+  short_author: Shahbazi et al.
+  title: Self-organization of the Human Embryo in the Absence of Maternal Tissues
+  short_title: Self-organization of the Human Embryo
+  container: Nature Cell Biology
+  volume: '18'
+  issue: '6'
+  year: 2016
+  pages: 700–708
+  doi: 10.1038/ncb3347
+  origin: brief
+simpson2008:
+  type: article
+  author: Ian A. Simpson et al.
+  short_author: Simpson et al.
+  title: 'The Facilitative Glucose Transporter GLUT3: 20 Years of Distinction'
+  short_title: The Facilitative Glucose Transporter GLUT3
+  container: American Journal of Physiology-Endocrinology and Metabolism
+  volume: '295'
+  issue: '2'
+  year: 2008
+  pages: E242–E253
+  doi: 10.1152/ajpendo.90388.2008
+  origin: brief
+vandevelde2008:
+  type: article
+  author: H. Van de Velde et al.
+  short_author: Van de Velde et al.
+  title: The Four Blastomeres of a 4-cell Stage Human Embryo Are Able to Develop Individually into Blastocysts with Inner Cell Mass and Trophectoderm
+  short_title: Four Blastomeres
+  container: Human Reproduction
+  volume: '23'
+  issue: '8'
+  year: 2008
+  pages: 1742–1747
+  doi: 10.1093/humrep/den190
+  origin: gapfill
+tarkowski1959:
+  type: article
+  author: Andrzej K. Tarkowski
+  short_author: Tarkowski
+  title: Experiments on the Development of Isolated Blastomeres of Mouse Eggs
+  short_title: Isolated Blastomeres of Mouse Eggs
+  container: Nature
+  volume: '184'
+  issue: '4695'
+  year: 1959
+  pages: 1286–1287
+  doi: 10.1038/1841286a0
+  origin: gapfill
+willadsen1979:
+  type: article
+  author: S. M. Willadsen
+  short_author: Willadsen
+  title: A Method for Culture of Micromanipulated Sheep Embryos and Its Use to Produce Monozygotic Twins
+  short_title: Micromanipulated Sheep Embryos
+  container: Nature
+  volume: '277'
+  issue: '5694'
+  year: 1979
+  pages: 298–300
+  doi: 10.1038/277298a0
+  origin: gapfill
+yu2016:
+  type: article
+  author: Chao Yu et al.
+  short_author: Yu et al.
+  title: BTG4 Is a Meiotic Cell Cycle–coupled Maternal-zygotic-transition Licensing Factor in Oocytes
+  short_title: BTG4 Is a Licensing Factor
+  container: Nature Structural &amp; Molecular Biology
+  volume: '23'
+  issue: '5'
+  year: 2016
+  pages: 387–394
+  doi: 10.1038/nsmb.3204
+  origin: gapfill
+fenelon2014:
+  type: article
+  author: Jane C. Fenelon, Arnab Banerjee, and Bruce D. Murphy
+  short_author: Fenelon, Banerjee, and Murphy
+  title: 'Embryonic Diapause: Development on Hold'
+  short_title: Embryonic Diapause
+  container: The International Journal of Developmental Biology
+  volume: '58'
+  issue: 2-3-4
+  year: 2014
+  pages: 163–174
+  doi: 10.1387/ijdb.140074bm
+  origin: gapfill
+leese2012:
+  type: article
+  author: Henry J Leese
+  short_author: Leese
+  title: 'Metabolism of the Preimplantation Embryo: 40 Years on'
+  short_title: Metabolism of the Preimplantation Embryo
+  container: Reproduction
+  volume: '143'
+  issue: '4'
+  year: 2012
+  pages: 417–427
+  doi: 10.1530/rep-11-0484
+  origin: gapfill
+hardy1999:
+  type: article
+  author: Kate Hardy
+  short_author: Hardy
+  title: Apoptosis in the Human Embryo
+  short_title: Apoptosis in the Human Embryo
+  container: Reviews of Reproduction
+  volume: '4'
+  issue: '3'
+  year: 1999
+  pages: 125–134
+  doi: 10.1530/ror.0.0040125
+  origin: gapfill
+tang2016:
+  type: article
+  author: Walfred W. C. Tang et al.
+  short_author: Tang et al.
+  title: Specification and Epigenetic Programming of the Human Germ Line
+  short_title: Specification and Epigenetic Programming
+  container: Nature Reviews Genetics
+  volume: '17'
+  issue: '10'
+  year: 2016
+  pages: 585–600
+  doi: 10.1038/nrg.2016.88
+  origin: gapfill
+smith2014:
+  type: article
+  author: Zachary D. Smith et al.
+  short_author: Smith et al.
+  title: DNA Methylation Dynamics of the Human Preimplantation Embryo
+  short_title: DNA Methylation Dynamics
+  container: Nature
+  volume: '511'
+  issue: '7511'
+  year: 2014
+  pages: 611–615
+  doi: 10.1038/nature13581
+  origin: gapfill
+kagawa2022:
+  type: article
+  author: Harunobu Kagawa et al.
+  short_author: Kagawa et al.
+  title: Human Blastoids Model Blastocyst Development and Implantation
+  short_title: Human Blastoids Model Blastocyst Development
+  container: Nature
+  volume: '601'
+  issue: '7894'
+  year: 2022
+  pages: 600–605
+  doi: 10.1038/s41586-021-04267-8
+  origin: gapfill
+yu2021:
+  type: article
+  author: Leqian Yu et al.
+  short_author: Yu et al.
+  title: Blastocyst-like Structures Generated from Human Pluripotent Stem Cells
+  short_title: Blastocyst-like Structures
+  container: Nature
+  volume: '591'
+  issue: '7851'
+  year: 2021
+  pages: 620–626
+  doi: 10.1038/s41586-021-03356-y
+  origin: gapfill
+wong2010:
+  type: article
+  author: Connie C Wong et al.
+  short_author: Wong et al.
+  title: Non-invasive Imaging of Human Embryos Before Embryonic Genome Activation Predicts Development to the Blastocyst Stage
+  short_title: Non-invasive Imaging of Human Embryos
+  container: Nature Biotechnology
+  volume: '28'
+  issue: '10'
+  year: 2010
+  pages: 1115–1121
+  doi: 10.1038/nbt.1686
+  origin: gapfill
+piotrowska2001:
+  type: article
+  author: Karolina Piotrowska and Magdalena Zernicka-Goetz
+  short_author: Piotrowska and Zernicka-Goetz
+  title: Role for Sperm in Spatial Patterning of the Early Mouse Embryo
+  short_title: Role for Sperm in Spatial Patterning
+  container: Nature
+  volume: '409'
+  issue: '6819'
+  year: 2001
+  pages: 517–521
+  doi: 10.1038/35054069
+  origin: gapfill
+wale2016:
+  type: article
+  author: Petra L. Wale and David K. Gardner
+  short_author: Wale and Gardner
+  title: The Effects of Chemical and Physical Factors on Mammalian Embryo Culture and Their Importance for the Practice of Assisted Human Reproduction
+  short_title: Effects of Chemical and Physical Factors
+  container: Human Reproduction Update
+  volume: '22'
+  issue: '1'
+  year: 2016
+  pages: 2–22
+  doi: 10.1093/humupd/dmv034
+  origin: gapfill
+hansen2007:
+  type: article
+  author: P.J. Hansen
+  short_author: Hansen
+  title: To Be or Not to be—Determinants of Embryonic Survival Following Heat Shock
+  short_title: To Be or Not to Be
+  container: Theriogenology
+  volume: '68'
+  year: 2007
+  pages: S40–S48
+  doi: 10.1016/j.theriogenology.2007.03.013
+  origin: gapfill
+griffiths1994:
+  type: article
+  author: Paul E. Griffiths and Russell D. Gray
+  short_author: Griffiths and Gray
+  title: Developmental Systems and Evolutionary Explanation
+  short_title: Developmental Systems and Evolutionary Explanation
+  container: Journal of Philosophy
+  volume: '91'
+  issue: '6'
+  year: 1994
+  pages: 277–304
+  doi: 10.2307/2940982
+  origin: gapfill
+kitano2002:
+  type: article
+  author: Hiroaki Kitano
+  short_author: Kitano
+  title: 'Systems Biology: A Brief Overview'
+  short_title: Systems Biology
+  container: Science
+  volume: '295'
+  issue: '5560'
+  year: 2002
+  pages: 1662–1664
+  doi: 10.1126/science.1069492
+  origin: gapfill
+huang2005:
+  type: article
+  author: Sui Huang et al.
+  short_author: Huang et al.
+  title: Cell Fates as High-Dimensional Attractor States of a Complex Gene Regulatory Network
+  short_title: Cell Fates as High-Dimensional Attractor States
+  container: Physical Review Letters
+  volume: '94'
+  issue: '12'
+  year: 2005
+  pages: '128701'
+  doi: 10.1103/physrevlett.94.128701
+  origin: gapfill
+montevil2015:
+  type: article
+  author: Maël Montévil and Matteo Mossio
+  short_author: Montévil and Mossio
+  title: Biological Organisation as Closure of Constraints
+  short_title: Biological Organisation as Closure of Constraints
+  container: Journal of Theoretical Biology
+  volume: '372'
+  year: 2015
+  pages: 179–191
+  doi: 10.1016/j.jtbi.2015.02.029
+  origin: gapfill
+ducibella2002:
+  type: article
+  author: Tom Ducibella et al.
+  short_author: Ducibella et al.
+  title: Egg-to-Embryo Transition Is Driven by Differential Responses to Ca2+ Oscillation Number
+  short_title: Egg-to-Embryo Transition
+  container: Developmental Biology
+  volume: '250'
+  issue: '2'
+  year: 2002
+  pages: 280–291
+  doi: 10.1006/dbio.2002.0788
+  origin: gapfill
+ozil2006:
+  type: article
+  author: Jean-Pierre Ozil et al.
+  short_author: Ozil et al.
+  title: Ca2+ Oscillatory Pattern in Fertilized Mouse Eggs Affects Gene Expression and Development to Term
+  short_title: Ca2+ Oscillatory Pattern
+  container: Developmental Biology
+  volume: '300'
+  issue: '2'
+  year: 2006
+  pages: 534–544
+  doi: 10.1016/j.ydbio.2006.08.041
+  origin: gapfill
+hoel2013:
+  type: article
+  author: Erik P. Hoel, Larissa Albantakis, and Giulio Tononi
+  short_author: Hoel, Albantakis, and Tononi
+  title: Quantifying Causal Emergence Shows That Macro Can Beat Micro
+  short_title: Quantifying Causal Emergence
+  container: Proceedings of the National Academy of Sciences
+  volume: '110'
+  issue: '49'
+  year: 2013
+  pages: 19790–19795
+  doi: 10.1073/pnas.1314922110
+  origin: gapfill
+bedau1997:
+  type: article
+  author: Mark A. Bedau
+  short_author: Bedau
+  title: Weak Emergence
+  short_title: Weak Emergence
+  container: Philosophical Perspectives
+  volume: 11
+  year: 1997
+  pages: 375–399
+  doi: 10.1111/0029-4624.31.s11.17
+  origin: gapfill
+tam2007:
+  type: article
+  author: Patrick P. L. Tam and David A. F. Loebel
+  short_author: Tam and Loebel
+  title: 'Gene Function in Mouse Embryogenesis: Get Set for Gastrulation'
+  short_title: Gene Function in Mouse Embryogenesis
+  container: Nature Reviews Genetics
+  volume: '8'
+  issue: '5'
+  year: 2007
+  pages: 368–381
+  doi: 10.1038/nrg2084
+  origin: gapfill
+liu1999:
+  type: article
+  author: Pentao Liu et al.
+  short_author: Liu et al.
+  title: Requirement for Wnt3 in Vertebrate Axis Formation
+  short_title: Requirement for Wnt3
+  container: Nature Genetics
+  volume: '22'
+  issue: '4'
+  year: 1999
+  pages: 361–365
+  doi: 10.1038/11932
+  origin: gapfill
+stern2005:
+  type: article
+  author: Claudio D. Stern
+  short_author: Stern
+  title: 'Neural Induction: Old Problem, New Findings, Yet More Questions'
+  short_title: Neural Induction
+  container: Development
+  volume: '132'
+  issue: '9'
+  year: 2005
+  pages: 2007–2021
+  doi: 10.1242/dev.01794
+  origin: gapfill
+yamanaka2010:
+  type: article
+  author: Yojiro Yamanaka, Fredrik Lanner, and Janet Rossant
+  short_author: Yamanaka, Lanner, and Rossant
+  title: FGF Signal-dependent Segregation of Primitive Endoderm and Epiblast in the Mouse Blastocyst
+  short_title: FGF Signal-dependent Segregation
+  container: Development
+  volume: '137'
+  issue: '5'
+  year: 2010
+  pages: 715–724
+  doi: 10.1242/dev.043471
+  origin: brief
+avilion2003:
+  type: article
+  author: Ariel A. Avilion et al.
+  short_author: Avilion et al.
+  title: Multipotent Cell Lineages in Early Mouse Development Depend on SOX2 Function
+  short_title: Multipotent Cell Lineages
+  container: Genes &amp; Development
+  volume: '17'
+  issue: '1'
+  year: 2003
+  pages: 126–140
+  doi: 10.1101/gad.224503
+  origin: gapfill
+johnson2008:
+  type: article
+  author: Rory Johnson et al.
+  short_author: Johnson et al.
+  title: REST Regulates Distinct Transcriptional Networks in Embryonic and Neural Stem Cells
+  short_title: REST Regulates Distinct Transcriptional Networks
+  container: PLoS Biology
+  volume: '6'
+  issue: '10'
+  year: 2008
+  pages: e256
+  doi: 10.1371/journal.pbio.0060256
+  origin: brief
+inoue2017:
+  type: article
+  author: Azusa Inoue et al.
+  short_author: Inoue et al.
+  title: Maternal H3K27me3 Controls DNA Methylation-independent Imprinting
+  short_title: Maternal H3K27me3 Controls Imprinting
+  container: Nature
+  volume: '547'
+  issue: '7664'
+  year: 2017
+  pages: 419–424
+  doi: 10.1038/nature23262
+  origin: gapfill
+erhardt2003:
+  type: article
+  author: Sylvia Erhardt et al.
+  short_author: Erhardt et al.
+  title: Consequences of the Depletion of Zygotic and Embryonic Enhancer of Zeste 2 During Preimplantation Mouse Development
+  short_title: Depletion of Zygotic and Embryonic Enhancer of Zeste 2
+  container: Development
+  volume: '130'
+  issue: '18'
+  year: 2003
+  pages: 4235–4248
+  doi: 10.1242/dev.00625
+  origin: gapfill
+okano1999:
+  type: article
+  author: Masaki Okano et al.
+  short_author: Okano et al.
+  title: DNA Methyltransferases Dnmt3a and Dnmt3b Are Essential for De Novo Methylation and Mammalian Development
+  short_title: DNA Methyltransferases Dnmt3a and Dnmt3b
+  container: Cell
+  volume: '99'
+  issue: '3'
+  year: 1999
+  pages: 247–257
+  doi: 10.1016/s0092-8674(00)81656-6
+  origin: gapfill
+liu2007:
+  type: article
+  author: Lin Liu et al.
+  short_author: Liu et al.
+  title: Telomere Lengthening Early in Development
+  short_title: Telomere Lengthening Early in Development
+  container: Nature Cell Biology
+  volume: '9'
+  issue: '12'
+  year: 2007
+  pages: 1436–1441
+  doi: 10.1038/ncb1664
+  origin: gapfill
+wright1996:
+  type: article
+  author: Woodring E. Wright et al.
+  short_author: Wright et al.
+  title: Telomerase Activity in Human Germline and Embryonic Tissues and Cells
+  short_title: Telomerase Activity in Human Germline
+  container: Developmental Genetics
+  volume: '18'
+  issue: '2'
+  year: 1996
+  pages: 173–179
+  doi: 10.1002/(sici)1520-6408(1996)18:2<173::aid-dvg10>3.0.co;2-3
+  origin: gapfill
+kerepesi2021:
+  type: article
+  author: Csaba Kerepesi et al.
+  short_author: Kerepesi et al.
+  title: Epigenetic Clocks Reveal a Rejuvenation Event During Embryogenesis Followed by Aging
+  short_title: Epigenetic Clocks Reveal a Rejuvenation Event
+  container: Science Advances
+  volume: '7'
+  issue: '26'
+  year: 2021
+  pages: eabg6082
+  doi: 10.1126/sciadv.abg6082
+  origin: gapfill
+hall2003:
+  type: article
+  author: Judith G Hall
+  short_author: Hall
+  title: Twinning
+  short_title: Twinning
+  container: The Lancet
+  volume: '362'
+  issue: '9385'
+  year: 2003
+  pages: 735–743
+  doi: 10.1016/s0140-6736(03)14237-7
+  origin: gapfill
+vitthala2009:
+  type: article
+  author: S. Vitthala et al.
+  short_author: Vitthala et al.
+  title: 'The Risk of Monozygotic Twins After Assisted Reproductive Technology: a Systematic Review and Meta-analysis'
+  short_title: The Risk of Monozygotic Twins
+  container: Human Reproduction Update
+  volume: '15'
+  issue: '1'
+  year: 2009
+  pages: 45–55
+  doi: 10.1093/humupd/dmn045
+  origin: gapfill
+busnelli2019:
+  type: article
+  author: Andrea Busnelli et al.
+  short_author: Busnelli et al.
+  title: 'Risk Factors for Monozygotic Twinning After in Vitro Fertilization: a Systematic Review and Meta-analysis'
+  short_title: Risk Factors for Monozygotic Twinning
+  container: Fertility and Sterility
+  volume: '111'
+  issue: '2'
+  year: 2019
+  pages: 302–317
+  doi: 10.1016/j.fertnstert.2018.10.025
+  origin: gapfill
+vandongen2021:
+  type: article
+  author: Jenny van Dongen et al.
+  short_author: van Dongen et al.
+  title: Identical Twins Carry a Persistent Epigenetic Signature of Early Genome Programming
+  short_title: Identical Twins Carry a Persistent Epigenetic Signature
+  container: Nature Communications
+  volume: '12'
+  issue: '1'
+  year: 2021
+  pages: '5618'
+  doi: 10.1038/s41467-021-25583-7
+  origin: brief
+landy1998:
+  type: article
+  author: H. Landy
+  short_author: Landy
+  title: 'The Vanishing Twin: a Review'
+  short_title: The Vanishing Twin
+  container: Human Reproduction Update
+  volume: '4'
+  issue: '2'
+  year: 1998
+  pages: 177–183
+  doi: 10.1093/humupd/4.2.177
+  origin: gapfill
+moffett2006:
+  type: article
+  author: Ashley Moffett and Charlie Loke
+  short_author: Moffett and Loke
+  title: Immunology of Placentation in Eutherian Mammals
+  short_title: Immunology of Placentation
+  container: Nature Reviews Immunology
+  volume: '6'
+  issue: '8'
+  year: 2006
+  pages: 584–594
+  doi: 10.1038/nri1897
+  origin: gapfill
+aluvihare2004:
+  type: article
+  author: Varuna R Aluvihare, Marinos Kallikourdis, and Alexander G Betz
+  short_author: Aluvihare, Kallikourdis, and Betz
+  title: Regulatory T Cells Mediate Maternal Tolerance to the Fetus
+  short_title: Regulatory T Cells Mediate Maternal Tolerance
+  container: Nature Immunology
+  volume: '5'
+  issue: '3'
+  year: 2004
+  pages: 266–271
+  doi: 10.1038/ni1037
+  origin: gapfill
+mor2010:
+  type: article
+  author: Gil Mor and Ingrid Cardenas
+  short_author: Mor and Cardenas
+  title: 'REVIEW ARTICLE: The Immune System in Pregnancy: A Unique Complexity'
+  short_title: REVIEW ARTICLE
+  container: American Journal of Reproductive Immunology
+  volume: '63'
+  issue: '6'
+  year: 2010
+  pages: 425–433
+  doi: 10.1111/j.1600-0897.2010.00836.x
+  origin: gapfill
+trivers1974:
+  type: article
+  author: Robert L. Trivers
+  short_author: Trivers
+  title: Parent-Offspring Conflict
+  short_title: Parent-Offspring Conflict
+  container: American Zoologist
+  volume: '14'
+  issue: '1'
+  year: 1974
+  pages: 249–264
+  doi: 10.1093/icb/14.1.249
+  origin: gapfill
+haig1993:
+  type: article
+  author: David Haig
+  short_author: Haig
+  title: Genetic Conflicts in Human Pregnancy
+  short_title: Genetic Conflicts in Human Pregnancy
+  container: The Quarterly Review of Biology
+  volume: '68'
+  issue: '4'
+  year: 1993
+  pages: 495–532
+  doi: 10.1086/418300
+  origin: gapfill
+haiggraham1991:
+  type: article
+  author: David Haig and Chris Graham
+  short_author: Haig and Graham
+  title: Genomic Imprinting and the Strange Case of the Insulin-like Growth Factor II Receptor
+  short_title: Genomic Imprinting and the Strange Case
+  container: Cell
+  volume: '64'
+  issue: '6'
+  year: 1991
+  pages: 1045–1046
+  doi: 10.1016/0092-8674(91)90256-x
+  origin: gapfill
+driever1988:
+  type: article
+  author: Wolfgang Driever and Christiane Nüsslein-Volhard
+  short_author: Driever and Nüsslein-Volhard
+  title: The Bicoid Protein Determines Position in the Drosophila Embryo in a Concentration-dependent Manner
+  short_title: The Bicoid Protein Determines Position
+  container: Cell
+  volume: '54'
+  issue: '1'
+  year: 1988
+  pages: 95–104
+  doi: 10.1016/0092-8674(88)90183-3
+  origin: gapfill
+cohen1997:
+  type: article
+  author: Jacques Cohen et al.
+  short_author: Cohen et al.
+  title: Birth of Infant After Transfer of Anucleate Donor Oocyte Cytoplasm into Recipient Eggs
+  short_title: Birth of Infant After Transfer
+  container: The Lancet
+  volume: '350'
+  issue: '9072'
+  year: 1997
+  pages: 186–187
+  doi: 10.1016/s0140-6736(05)62353-7
+  origin: gapfill
+tong2000:
+  type: article
+  author: Zhi-Bin Tong et al.
+  short_author: Tong et al.
+  title: Mater, a Maternal Effect Gene Required for Early Embryonic Development in Mice
+  short_title: Mater, a Maternal Effect Gene
+  container: Nature Genetics
+  volume: '26'
+  issue: '3'
+  year: 2000
+  pages: 267–268
+  doi: 10.1038/81547
+  origin: gapfill
+wilmut1997:
+  type: article
+  author: I. Wilmut et al.
+  short_author: Wilmut et al.
+  title: Viable Offspring Derived from Fetal and Adult Mammalian Cells
+  short_title: Viable Offspring Derived from Fetal and Adult Mammalian Cells
+  container: Nature
+  volume: '385'
+  issue: '6619'
+  year: 1997
+  pages: 810–813
+  doi: 10.1038/385810a0
+  origin: gapfill
+tachibana2013:
+  type: article
+  author: Masahito Tachibana et al.
+  short_author: Tachibana et al.
+  title: Human Embryonic Stem Cells Derived by Somatic Cell Nuclear Transfer
+  short_title: Human Embryonic Stem Cells Derived by Nuclear Transfer
+  container: Cell
+  volume: '153'
+  issue: '6'
+  year: 2013
+  pages: 1228–1238
+  doi: 10.1016/j.cell.2013.05.006
+  origin: gapfill
+beyhan2007:
+  type: article
+  author: Zeki Beyhan, Amy E. Iager, and Jose B. Cibelli
+  short_author: Beyhan, Iager, and Cibelli
+  title: 'Interspecies Nuclear Transfer: Implications for Embryonic Stem Cell Biology'
+  short_title: Interspecies Nuclear Transfer
+  container: Cell Stem Cell
+  volume: '1'
+  issue: '5'
+  year: 2007
+  pages: 502–512
+  doi: 10.1016/j.stem.2007.10.009
+  origin: brief
+mazid2022:
+  type: article
+  author: Md. Abdul Mazid et al.
+  short_author: Mazid et al.
+  title: Rolling Back Human Pluripotent Stem Cells to an Eight-cell Embryo-like Stage
+  short_title: Rolling Back Human Pluripotent Stem Cells
+  container: Nature
+  volume: '605'
+  issue: '7909'
+  year: 2022
+  pages: 315–324
+  doi: 10.1038/s41586-022-04625-0
+  origin: gapfill
+macfarlan2012:
+  type: article
+  author: Todd S. Macfarlan et al.
+  short_author: Macfarlan et al.
+  title: Embryonic Stem Cell Potency Fluctuates with Endogenous Retrovirus Activity
+  short_title: Embryonic Stem Cell Potency Fluctuates
+  container: Nature
+  volume: '487'
+  issue: '7405'
+  year: 2012
+  pages: 57–63
+  doi: 10.1038/nature11244
+  origin: gapfill
+gurdon1962:
+  type: article
+  author: J. B. Gurdon
+  short_author: Gurdon
+  title: The Developmental Capacity of Nuclei Taken from Intestinal Epithelium Cells of Feeding Tadpoles
+  short_title: The Developmental Capacity of Nuclei
+  container: Development
+  volume: '10'
+  issue: '4'
+  year: 1962
+  pages: 622–640
+  doi: 10.1242/dev.10.4.622
+  origin: gapfill
+dupre2018:
+  type: book
+  title: 'Everything Flows: Towards a Processual Philosophy of Biology'
+  short_title: Everything Flows
+  year: 2018
+  origin: gapfill
+  author: Daniel J. Nicholson and John Dupré, eds.
+  short_author: Nicholson and Dupré
+  place: Oxford
+  publisher: Oxford University Press
+moreno2015:
+  type: book
+  author: Alvaro Moreno and Matteo Mossio
+  short_author: Moreno and Mossio
+  title: 'Biological Autonomy: A Philosophical and Theoretical Enquiry'
+  short_title: Biological Autonomy
+  year: 2015
+  origin: gapfill
+  place: Dordrecht
+  publisher: Springer
+gerhart1989:
+  type: article
+  author: J. Gerhart et al.
+  short_author: Gerhart et al.
+  title: 'Cortical Rotation of the Xenopus Egg: Consequences for the Anteroposterior Pattern of Embryonic Dorsal Development'
+  short_title: Cortical Rotation of the Xenopus Egg
+  container: Development
+  volume: '107'
+  issue: Supplement
+  year: 1989
+  pages: 37–51
+  doi: 10.1242/dev.107.supplement.37
+  origin: gapfill
+carter2018:
+  type: article
+  author: A.M. Carter
+  short_author: Carter
+  title: 'Classics Revisited: Miguel Fernández on Germ Layer Inversion and Specific Polyembryony in Armadillos'
+  short_title: Classics Revisited
+  container: Placenta
+  volume: '61'
+  year: 2018
+  pages: 55–60
+  doi: 10.1016/j.placenta.2017.11.006
+  origin: gapfill
+trowsdale2006:
+  type: article
+  author: John Trowsdale and Alexander G Betz
+  short_author: Trowsdale and Betz
+  title: 'Mother''s Little Helpers: Mechanisms of Maternal-fetal Tolerance'
+  short_title: Mother's Little Helpers
+  container: Nature Immunology
+  volume: '7'
+  issue: '3'
+  year: 2006
+  pages: 241–246
+  doi: 10.1038/ni1317
+  origin: brief
+erlebacher2013:
+  type: article
+  author: Adrian Erlebacher
+  short_author: Erlebacher
+  title: Immunology of the Maternal-Fetal Interface
+  short_title: Immunology of the Maternal-Fetal Interface
+  container: Annual Review of Immunology
+  volume: '31'
+  issue: '1'
+  year: 2013
+  pages: 387–411
+  doi: 10.1146/annurev-immunol-032712-100003
+  origin: brief
+yang2022:
+  type: article
+  author: Yiran Yang et al.
+  short_author: Yang et al.
+  title: Advances in the Study of HLA Class Ib in Maternal-fetal Immune Tolerance
+  short_title: HLA Class Ib
+  container: Frontiers in Immunology
+  volume: '13'
+  year: 2022
+  pages: '976289'
+  doi: 10.3389/fimmu.2022.976289
+  origin: brief
+turner2014:
+  type: article
+  author: David A Turner et al.
+  short_author: Turner et al.
+  title: Brachyury Cooperates with Wnt/β-catenin Signalling to Elicit Primitive-streak-like Behaviour in Differentiating Mouse Embryonic Stem Cells
+  short_title: Brachyury Cooperates with Wnt/β-catenin Signalling
+  container: BMC Biology
+  volume: '12'
+  issue: '1'
+  year: 2014
+  pages: '63'
+  doi: 10.1186/s12915-014-0063-7
+  origin: brief
+gilbert2020:
+  type: book
+  author: Scott F. Gilbert and Michael J. F. Barresi
+  short_author: Gilbert and Barresi
+  title: Developmental Biology
+  short_title: Developmental Biology
+  edition: 12th ed.
+  place: New York
+  publisher: Oxford University Press
+  year: 2020
+  origin: collection
+openstax2018:
+  type: book
+  author: Mary Ann Clark, Matthew Douglas, and Jung Choi
+  short_author: Clark, Douglas, and Choi
+  title: Biology 2e
+  short_title: Biology 2e
+  place: Houston
+  publisher: OpenStax
+  year: 2018
+  url: https://openstax.org/details/books/biology-2e
+  origin: collection
+schrodinger1944:
+  type: book
+  author: Erwin Schrödinger
+  short_author: Schrödinger
+  title: What Is Life? The Physical Aspect of the Living Cell
+  short_title: What Is Life?
+  place: Cambridge
+  publisher: Cambridge University Press
+  year: 1944
+  origin: gapfill
+oyama2001:
+  type: book
+  author: Susan Oyama, Paul E. Griffiths, and Russell D. Gray, eds.
+  short_author: Oyama, Griffiths, and Gray
+  title: 'Cycles of Contingency: Developmental Systems and Evolution'
+  short_title: Cycles of Contingency
+  place: Cambridge, MA
+  publisher: MIT Press
+  year: 2001
+  origin: gapfill
+chalmers2006:
+  type: chapter
+  author: David J. Chalmers
+  short_author: Chalmers
+  title: Strong and Weak Emergence
+  short_title: Strong and Weak Emergence
+  container: The Re-Emergence of Emergence
+  editor: Philip Clayton and Paul Davies
+  place: Oxford
+  publisher: Oxford University Press
+  year: 2006
+  origin: gapfill
+waddington1957:
+  type: book
+  author: C. H. Waddington
+  short_author: Waddington
+  title: The Strategy of the Genes
+  short_title: Strategy of the Genes
+  place: London
+  publisher: George Allen & Unwin
+  year: 1957
+  origin: gapfill
+nicolis1977:
+  type: book
+  author: Grégoire Nicolis and Ilya Prigogine
+  short_author: Nicolis and Prigogine
+  title: Self-Organization in Nonequilibrium Systems
+  short_title: Self-Organization
+  place: New York
+  publisher: Wiley
+  year: 1977
+  origin: gapfill
+otsuki2016:
+  type: article
+  author: Junko Otsuki et al.
+  short_author: Otsuki et al.
+  title: Grade and Looseness of the Inner Cell Mass May Lead to the Development of Monochorionic Diamniotic Twins
+  short_title: Grade and Looseness of the Inner Cell Mass
+  container: Fertility and Sterility
+  volume: '106'
+  issue: '3'
+  year: 2016
+  pages: 640–644
+  doi: 10.1016/j.fertnstert.2016.05.007
+  origin: gapfill
+mzreview2024:
+  type: article
+  author: Hongbin Jin, Yang Han, and Jennifer Zenker
+  short_author: Jin, Han, and Zenker
+  title: 'Cellular Mechanisms of Monozygotic Twinning: Clues from Assisted Reproduction'
+  short_title: Cellular Mechanisms of Monozygotic Twinning
+  container: Human Reproduction Update
+  volume: '30'
+  issue: '6'
+  year: 2024
+  pages: 692–705
+  doi: 10.1093/humupd/dmae022
+  origin: brief
+incarceration2018:
+  type: article
+  author: Yi-Fan Gu et al.
+  short_author: Gu et al.
+  title: Inner Cell Mass Incarceration in 8-shaped Blastocysts Does Not Increase Monozygotic Twinning in Preimplantation Genetic Diagnosis and Screening Patients
+  short_title: Inner Cell Mass Incarceration
+  container: PLOS ONE
+  volume: '13'
+  issue: '1'
+  year: 2018
+  pages: e0190776
+  doi: 10.1371/journal.pone.0190776
+  origin: gapfill
+que2017:
+  type: article
+  author: Emily L. Que et al.
+  short_author: Que et al.
+  title: Zinc Sparks Induce Physiochemical Changes in the Egg Zona Pellucida That Prevent Polyspermy
+  short_title: Zinc Sparks Induce Physiochemical Changes
+  container: Integrative Biology
+  volume: '9'
+  issue: '2'
+  year: 2017
+  pages: 135–144
+  doi: 10.1039/c6ib00212a
+  origin: gapfill
+wright2001:
+  type: article
+  author: Darin L. Wright et al.
+  short_author: Wright et al.
+  title: Characterization of Telomerase Activity in the Human Oocyte and Preimplantation Embryo
+  short_title: Characterization of Telomerase Activity
+  container: Molecular Human Reproduction
+  volume: '7'
+  issue: '10'
+  year: 2001
+  pages: 947–955
+  doi: 10.1093/molehr/7.10.947
+  origin: gapfill
+turner2010:
+  type: article
+  author: S. Turner et al.
+  short_author: Turner et al.
+  title: Telomere Lengths in Human Oocytes, Cleavage Stage Embryos and Blastocysts
+  short_title: Telomere Lengths in Human Oocytes
+  container: Molecular Human Reproduction
+  volume: '16'
+  issue: '9'
+  year: 2010
+  pages: 685–694
+  doi: 10.1093/molehr/gaq048
+  origin: gapfill
+ozilhuneau2001:
+  type: article
+  author: Jean-Pierre Ozil and Daniel Huneau
+  short_author: Ozil and Huneau
+  title: 'Activation of Rabbit Oocytes: The Impact of the Ca2+ Signal Regime on Development'
+  short_title: Activation of Rabbit Oocytes
+  container: Development
+  volume: '128'
+  issue: '6'
+  year: 2001
+  pages: 917–928
+  doi: 10.1242/dev.128.6.917
+  origin: gapfill
+yoon2008:
+  type: article
+  author: Sook-Young Yoon et al.
+  short_author: Yoon et al.
+  title: Human Sperm Devoid of PLC, Zeta 1 Fail to Induce Ca2+ Release and Are Unable to Initiate the First Step of Embryo Development
+  short_title: Human Sperm Devoid of PLC, Zeta 1
+  container: Journal of Clinical Investigation
+  volume: '118'
+  issue: '11'
+  year: 2008
+  pages: 3671–3681
+  doi: 10.1172/jci36942
+  origin: gapfill
+reichmann2018:
+  type: article
+  author: Judith Reichmann et al.
+  short_author: Reichmann et al.
+  title: Dual-Spindle Formation in Zygotes Keeps Parental Genomes Apart in Early Mammalian Embryos
+  short_title: Dual-Spindle Formation in Zygotes
+  container: Science
+  volume: '361'
+  issue: '6398'
+  year: 2018
+  pages: 189–193
+  doi: 10.1126/science.aar7462
+  origin: gapfill
+schneider2021:
+  type: article
+  author: Isabell Schneider et al.
+  short_author: Schneider et al.
+  title: Dual Spindles Assemble in Bovine Zygotes despite the Presence of Paternal Centrosomes
+  short_title: Dual Spindles Assemble in Bovine Zygotes
+  container: Journal of Cell Biology
+  volume: '220'
+  issue: '11'
+  year: 2021
+  pages: e202010106
+  doi: 10.1083/jcb.202010106
+  origin: gapfill
+xu2019:
+  type: article
+  author: Xiaoming Xu et al.
+  short_author: Xu et al.
+  title: Observation of Two Separate Bipolar Spindles in the Human Zygote
+  short_title: Two Separate Bipolar Spindles
+  container: Journal of Assisted Reproduction and Genetics
+  volume: '36'
+  issue: '4'
+  year: 2019
+  pages: 601–602
+  doi: 10.1007/s10815-019-01440-x
+  origin: gapfill
+cavazza2021:
+  type: article
+  author: Tommaso Cavazza et al.
+  short_author: Cavazza et al.
+  title: Parental Genome Unification Is Highly Error-Prone in Mammalian Embryos
+  short_title: Parental Genome Unification
+  container: Cell
+  volume: '184'
+  issue: '11'
+  year: 2021
+  pages: 2860–2877
+  doi: 10.1016/j.cell.2021.04.013
+  origin: gapfill
+spanos2002:
+  type: article
+  author: Sophie Spanos et al.
+  short_author: Spanos et al.
+  title: Caspase Activity and Expression of Cell Death Genes during Development of Human Preimplantation Embryos
+  short_title: Caspase Activity and Expression of Cell Death Genes
+  container: Reproduction
+  volume: '124'
+  issue: '3'
+  year: 2002
+  pages: 353–363
+  doi: 10.1530/rep.0.1240353
+  origin: gapfill
+cohen1998:
+  type: article
+  author: Jacques Cohen et al.
+  short_author: Cohen et al.
+  title: Ooplasmic Transfer in Mature Human Oocytes
+  short_title: Ooplasmic Transfer
+  container: Molecular Human Reproduction
+  volume: '4'
+  issue: '3'
+  year: 1998
+  pages: 269–280
+  doi: 10.1093/molehr/4.3.269
+  origin: gapfill
+barritt2001:
+  type: article
+  author: Jason A. Barritt et al.
+  short_author: Barritt et al.
+  title: Mitochondria in Human Offspring Derived from Ooplasmic Transplantation
+  short_title: Mitochondria in Human Offspring
+  container: Human Reproduction
+  volume: '16'
+  issue: '3'
+  year: 2001
+  pages: 513–516
+  doi: 10.1093/humrep/16.3.513
+  origin: gapfill
+coticchio2025:
+  type: article
+  author: Giovanni Coticchio et al. (ESHRE/ALPHA Istanbul Consensus Working Group)
+  short_author: Coticchio et al.
+  title: 'The Istanbul Consensus Update: A Revised ESHRE/ALPHA Consensus on Oocyte and Embryo Static and Dynamic Morphological Assessment'
+  short_title: Istanbul Consensus Update
+  container: Human Reproduction
+  volume: '40'
+  issue: '6'
+  year: 2025
+  pages: 989–1035
+  doi: 10.1093/humrep/deaf021
+  origin: gapfill
+chen2015:
+  type: article
+  author: Daniel T. N. Chen et al.
+  short_author: Chen et al.
+  title: ATP Consumption of Eukaryotic Flagella Measured at a Single-Cell Level
+  short_title: ATP Consumption of Eukaryotic Flagella
+  container: Biophysical Journal
+  volume: '109'
+  issue: '12'
+  year: 2015
+  pages: 2562–2573
+  doi: 10.1016/j.bpj.2015.11.003
+  origin: gapfill
+king2000:
+  type: article
+  author: Ashley King et al.
+  short_author: King et al.
+  title: Surface Expression of HLA-C Antigen by Human Extravillous Trophoblast
+  short_title: Surface Expression of HLA-C
+  container: Placenta
+  volume: '21'
+  issue: '4'
+  year: 2000
+  pages: 376–387
+  doi: 10.1053/plac.1999.0496
+  origin: gapfill
+lushur1997:
+  type: article
+  author: Qingxian Lu and Barry D. Shur
+  short_author: Lu and Shur
+  title: Sperm from β1,4-Galactosyltransferase-Null Mice Are Refractory to ZP3-Induced Acrosome Reactions and Penetrate the Zona Pellucida Poorly
+  short_title: Sperm from β1,4-Galactosyltransferase-Null Mice
+  container: Development
+  volume: '124'
+  issue: '20'
+  year: 1997
+  pages: 4121–4131
+  doi: 10.1242/dev.124.20.4121
+  origin: gapfill
+avella2014:
+  type: article
+  author: Matteo A. Avella, Boris Baibakov, and Jurrien Dean
+  short_author: Avella, Baibakov, and Dean
+  title: A Single Domain of the ZP2 Zona Pellucida Protein Mediates Gamete Recognition in Mice and Humans
+  short_title: Single Domain of the ZP2 Zona Pellucida Protein
+  container: Journal of Cell Biology
+  volume: '205'
+  issue: '6'
+  year: 2014
+  pages: 801–809
+  doi: 10.1083/jcb.201404025
+  origin: gapfill
+meseguer2011:
+  type: article
+  author: Marcos Meseguer et al.
+  short_author: Meseguer et al.
+  title: The Use of Morphokinetics as a Predictor of Embryo Implantation
+  short_title: Use of Morphokinetics
+  container: Human Reproduction
+  volume: '26'
+  issue: '10'
+  year: 2011
+  pages: 2658–2671
+  doi: 10.1093/humrep/der256
+  origin: gapfill
+blackiston2008:
+  type: article
+  author: Douglas J. Blackiston, Elena Silva Casey, and Martha R. Weiss
+  short_author: Blackiston, Silva Casey, and Weiss
+  title: 'Retention of Memory through Metamorphosis: Can a Moth Remember What It Learned as a Caterpillar?'
+  short_title: 'Retention of Memory through Metamorphosis'
+  container: PLoS ONE
+  volume: '3'
+  issue: '3'
+  year: 2008
+  pages: e1736
+  doi: 10.1371/journal.pone.0001736
+  origin: gapfill
+rysavy2015:
+  type: article
+  author: Matthew A. Rysavy et al.
+  short_author: Rysavy et al.
+  title: 'Between-Hospital Variation in Treatment and Outcomes in Extremely Preterm Infants'
+  short_title: 'Between-Hospital Variation'
+  container: New England Journal of Medicine
+  volume: '372'
+  issue: '19'
+  year: 2015
+  pages: 1801–1811
+  doi: 10.1056/nejmoa1410689
+  origin: gapfill
+bell2022:
+  type: article
+  author: Edward F. Bell et al.
+  short_author: Bell et al.
+  title: 'Mortality, In-Hospital Morbidity, Care Practices, and 2-Year Outcomes for Extremely Preterm Infants in the US, 2013–2018'
+  short_title: 'Outcomes for Extremely Preterm Infants'
+  container: JAMA
+  volume: '327'
+  issue: '3'
+  year: 2022
+  pages: 248–263
+  doi: 10.1001/jama.2021.23580
+  origin: gapfill
+kauffman1986:
+  type: article
+  author: Stuart A. Kauffman
+  short_author: Kauffman
+  title: 'Autocatalytic Sets of Proteins'
+  short_title: 'Autocatalytic Sets of Proteins'
+  container: Journal of Theoretical Biology
+  volume: '119'
+  issue: '1'
+  year: 1986
+  pages: 1–24
+  doi: 10.1016/s0022-5193(86)80047-9
+  origin: gapfill
+vaidya2012:
+  type: article
+  author: Nilesh Vaidya et al.
+  short_author: Vaidya et al.
+  title: 'Spontaneous Network Formation among Cooperative RNA Replicators'
+  short_title: 'Spontaneous Network Formation'
+  container: Nature
+  volume: '491'
+  issue: '7422'
+  year: 2012
+  pages: 72–77
+  doi: 10.1038/nature11549
+  origin: gapfill
+prusiner1998:
+  type: article
+  author: Stanley B. Prusiner
+  short_author: Prusiner
+  title: 'Prions'
+  short_title: 'Prions'
+  container: Proceedings of the National Academy of Sciences
+  volume: '95'
+  issue: '23'
+  year: 1998
+  pages: 13363–13383
+  doi: 10.1073/pnas.95.23.13363
+  origin: gapfill
+kruger1982:
+  type: article
+  author: Kelly Kruger et al.
+  short_author: Kruger et al.
+  title: 'Self-Splicing RNA: Autoexcision and Autocyclization of the Ribosomal RNA Intervening Sequence of Tetrahymena'
+  short_title: 'Self-Splicing RNA'
+  container: Cell
+  volume: '31'
+  issue: '1'
+  year: 1982
+  pages: 147–157
+  doi: 10.1016/0092-8674(82)90414-7
+  origin: gapfill
+lincolnjoyce2009:
+  type: article
+  author: Tracey A. Lincoln and Gerald F. Joyce
+  short_author: Lincoln and Joyce
+  title: 'Self-Sustained Replication of an RNA Enzyme'
+  short_title: 'Self-Sustained Replication'
+  container: Science
+  volume: '323'
+  issue: '5918'
+  year: 2009
+  pages: 1229–1232
+  doi: 10.1126/science.1167856
+  origin: gapfill
+pradeu2018:
+  type: chapter
+  author: Thomas Pradeu
+  short_author: Pradeu
+  title: 'Genidentity and Biological Processes'
+  short_title: 'Genidentity and Biological Processes'
+  container: 'Everything Flows: Towards a Processual Philosophy of Biology'
+  editor: Daniel J. Nicholson and John Dupré
+  place: Oxford
+  publisher: Oxford University Press
+  year: 2018
+  pages: 96–112
+  doi: 10.1093/oso/9780198779636.003.0005
+  origin: gapfill
+difrisco2020:
+  type: chapter
+  author: James DiFrisco and Matteo Mossio
+  short_author: DiFrisco and Mossio
+  title: 'Diachronic Identity in Complex Life Cycles: An Organisational Perspective'
+  short_title: 'Diachronic Identity in Complex Life Cycles'
+  container: 'Biological Identity: Perspectives from Metaphysics and the Philosophy of Biology'
+  editor: Anne Sophie Meincke and John Dupré
+  place: London
+  publisher: Routledge
+  year: 2020
+  pages: 177–199
+  doi: 10.4324/9781351066389-10
+  origin: gapfill
+partridge2017:
+  type: article
+  author: Emily A. Partridge et al.
+  short_author: Partridge et al.
+  title: 'An Extra-Uterine System to Physiologically Support the Extreme Premature Lamb'
+  short_title: 'Extra-Uterine System'
+  container: Nature Communications
+  volume: '8'
+  year: 2017
+  pages: '15112'
+  doi: 10.1038/ncomms15112
+  origin: gapfill
+aguilera2021:
+  type: article
+  author: Alejandro Aguilera-Castrejon et al.
+  short_author: Aguilera-Castrejon et al.
+  title: 'Ex Utero Mouse Embryogenesis from Pre-Gastrulation to Late Organogenesis'
+  short_title: 'Ex Utero Mouse Embryogenesis'
+  container: Nature
+  volume: '593'
+  issue: '7857'
+  year: 2021
+  pages: 119–124
+  doi: 10.1038/s41586-021-03416-3
+  origin: gapfill
+buganim2013:
+  type: article
+  author: Yosef Buganim, Dina A. Faddah, and Rudolf Jaenisch
+  short_author: Buganim, Faddah, and Jaenisch
+  title: 'Mechanisms and Models of Somatic Cell Reprogramming'
+  short_title: 'Mechanisms and Models of Somatic Cell Reprogramming'
+  container: Nature Reviews Genetics
+  volume: '14'
+  issue: '6'
+  year: 2013
+  pages: 427–439
+  doi: 10.1038/nrg3473
+  origin: gapfill
+matoba2018:
+  type: article
+  author: Shogo Matoba and Yi Zhang
+  short_author: Matoba and Zhang
+  title: 'Somatic Cell Nuclear Transfer Reprogramming: Mechanisms and Applications'
+  short_title: 'Somatic Cell Nuclear Transfer Reprogramming'
+  container: Cell Stem Cell
+  volume: '23'
+  issue: '4'
+  year: 2018
+  pages: 471–485
+  doi: 10.1016/j.stem.2018.06.018
+  origin: gapfill
+wilcox1988:
+  type: article
+  author: Allen J. Wilcox et al.
+  short_author: Wilcox et al.
+  title: 'Incidence of Early Loss of Pregnancy'
+  short_title: 'Incidence of Early Loss of Pregnancy'
+  container: New England Journal of Medicine
+  volume: '319'
+  issue: '4'
+  year: 1988
+  pages: 189–194
+  doi: 10.1056/nejm198807283190401
+  origin: gapfill
+jarvis2016:
+  type: article
+  author: Gavin E. Jarvis
+  short_author: Jarvis
+  title: 'Early Embryo Mortality in Natural Human Reproduction: What the Data Say'
+  short_title: 'Early Embryo Mortality'
+  container: F1000Research
+  volume: '5'
+  year: 2016
+  pages: '2765'
+  doi: 10.12688/f1000research.8937.2
+  origin: gapfill
+koch2016:
+  type: article
+  author: Christof Koch et al.
+  short_author: Koch et al.
+  title: 'Neural Correlates of Consciousness: Progress and Problems'
+  short_title: 'Neural Correlates of Consciousness'
+  container: Nature Reviews Neuroscience
+  volume: '17'
+  issue: '5'
+  year: 2016
+  pages: 307–321
+  doi: 10.1038/nrn.2016.22
+  origin: gapfill
+tyser2016:
+  type: article
+  author: Richard C. V. Tyser et al.
+  short_author: Tyser et al.
+  title: 'Calcium Handling Precedes Cardiac Differentiation to Initiate the First Heartbeat'
+  short_title: 'Calcium Handling Precedes Cardiac Differentiation'
+  container: eLife
+  volume: '5'
+  year: 2016
+  pages: e17113
+  doi: 10.7554/elife.17113
+  origin: gapfill
+deyoreo2003:
+  type: article
+  author: James J. De Yoreo and Peter G. Vekilov
+  short_author: De Yoreo and Vekilov
+  title: 'Principles of Crystal Nucleation and Growth'
+  short_title: 'Principles of Crystal Nucleation and Growth'
+  container: Reviews in Mineralogy and Geochemistry
+  volume: '54'
+  issue: '1'
+  year: 2003
+  pages: 57–93
+  doi: 10.2113/0540057
+  origin: gapfill
+ghiselin1974:
+  type: article
+  author: Michael T. Ghiselin
+  short_author: Ghiselin
+  title: A Radical Solution to the Species Problem
+  short_title: Radical Solution to the Species Problem
+  container: Systematic Zoology
+  volume: '23'
+  issue: '4'
+  year: 1974
+  pages: 536–544
+  doi: 10.2307/2412471
+  origin: author
+hull1976:
+  type: article
+  author: David L. Hull
+  short_author: Hull
+  title: Are Species Really Individuals?
+  short_title: Are Species Really Individuals?
+  container: Systematic Zoology
+  volume: '25'
+  issue: '2'
+  year: 1976
+  pages: 174–191
+  doi: 10.2307/2412744
+  origin: author
+hull1978:
+  type: article
+  author: David L. Hull
+  short_author: Hull
+  title: A Matter of Individuality
+  short_title: Matter of Individuality
+  container: Philosophy of Science
+  volume: '45'
+  issue: '3'
+  year: 1978
+  pages: 335–360
+  doi: 10.1086/288811
+  origin: author
+donald1958:
+  type: article
+  author: Ian Donald, John MacVicar, and T. G. Brown
+  short_author: Donald, MacVicar, and Brown
+  title: Investigation of Abdominal Masses by Pulsed Ultrasound
+  short_title: Investigation of Abdominal Masses
+  container: The Lancet
+  volume: '271'
+  issue: '7032'
+  year: 1958
+  pages: 1188–1195
+  doi: 10.1016/s0140-6736(58)91905-6
+  origin: gapfill
+edwards1969:
+  type: article
+  author: R. G. Edwards, B. D. Bavister, and P. C. Steptoe
+  short_author: Edwards, Bavister, and Steptoe
+  title: Early Stages of Fertilization in Vitro of Human Oocytes Matured in Vitro
+  short_title: Early Stages of Fertilization in Vitro
+  container: Nature
+  volume: '221'
+  issue: '5181'
+  year: 1969
+  pages: 632–635
+  doi: 10.1038/221632a0
+  origin: gapfill
+steptoe1978:
+  type: article
+  author: P. C. Steptoe and R. G. Edwards
+  short_author: Steptoe and Edwards
+  title: Birth after the Reimplantation of a Human Embryo
+  short_title: Birth after the Reimplantation
+  container: The Lancet
+  volume: '312'
+  issue: '8085'
+  year: 1978
+  pages: '366'
+  doi: 10.1016/s0140-6736(78)92957-4
+  origin: gapfill
+stoll2015:
+  type: article
+  author: Barbara J. Stoll et al.
+  short_author: Stoll et al.
+  title: Trends in Care Practices, Morbidity, and Mortality of Extremely Preterm Neonates, 1993–2012
+  short_title: Trends in Care Practices
+  container: JAMA
+  volume: '314'
+  issue: '10'
+  year: 2015
+  pages: 1039–1051
+  doi: 10.1001/jama.2015.10244
+  origin: gapfill
