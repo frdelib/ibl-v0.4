@@ -53,9 +53,9 @@ jobs:
           HUGO_CACHEDIR: ${{ runner.temp }}/hugo_cache
           HUGO_ENVIRONMENT: production
         run: |
+          # baseURL comes from hugo.toml (https://frdelib.org/ibl-v0.4/), so assets are always https
           hugo \
-            --minify \
-            --baseURL "${{ steps.pages.outputs.base_url }}/"
+            --minify
       - name: Build full-book PDF
         run: |
           # Serve the built site under its real sub-path so absolute URLs (cover image) resolve
